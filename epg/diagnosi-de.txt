@@ -1,158 +1,159 @@
-Guida: 249 canali con programmi nella finestra; scelti: 68
+Guida: 251 canali con programmi nella finestra; scelti: 69
 
 == Canali della GUIDA (con programmi) e se agganciati ==
 SI  123.tv.de | 123.tv | 39 programmi
-NO  13th.Street.Universal.de | 13th Street Universal | 51 programmi
-NO  3+.de | 3+ | 20 programmi
-SI  3sat.de | 3sat | 54 programmi
-SI  ANIXE.de | ANIXE | 53 programmi
-SI  ARD.alpha.de | ARD alpha | 71 programmi
-SI  ARTE.de | ARTE | 43 programmi
-NO  ATV.II.de | ATV II | 48 programmi
-NO  ATV.de | ATV | 30 programmi
-SI  AXN.Black.de | AXN Black | 34 programmi
-SI  AXN.White.de | AXN White | 41 programmi
-NO  Adult.Channel.de | Adult Channel | 46 programmi
+NO  13th.Street.Universal.de | 13th Street Universal | 50 programmi
+NO  3+.de | 3+ | 24 programmi
+SI  3sat.de | 3sat | 56 programmi
+SI  ANIXE.de | ANIXE | 62 programmi
+SI  ARD.alpha.de | ARD alpha | 69 programmi
+SI  ARTE.de | ARTE | 46 programmi
+NO  ATV.II.de | ATV II | 47 programmi
+NO  ATV.de | ATV | 23 programmi
+SI  AXN.Black.de | AXN Black | 42 programmi
+SI  AXN.White.de | AXN White | 42 programmi
+NO  Adult.Channel.de | Adult Channel | 28 programmi
 NO  Al.Jazeera.de | Al Jazeera | 60 programmi
-NO  Animal.Planet.de | Animal Planet | 57 programmi
-NO  Auto.Motor.Sport.de | Auto Motor Sport | 91 programmi
-NO  BBC.News.de | BBC News | 74 programmi
-NO  BBC.One.de | BBC One | 35 programmi
+NO  Animal.Planet.de | Animal Planet | 56 programmi
+NO  Auto.Motor.Sport.de | Auto Motor Sport | 92 programmi
+NO  BBC.News.de | BBC News | 72 programmi
+NO  BBC.One.de | BBC One | 40 programmi
 NO  BBC.Two.de | BBC Two | 42 programmi
-NO  BBC.World.News.de | BBC World News | 75 programmi
-NO  BBC.four.de | BBC four | 25 programmi
-NO  BR.de | BR | 64 programmi
-NO  Beate-Uhse.TV.de | Beate-Uhse.TV | 27 programmi
-NO  Belgien.1.de | Belgien 1 | 76 programmi
-NO  Bergblick.de | Bergblick | 55 programmi
-SI  Bibel.TV.de | Bibel TV | 74 programmi
+NO  BBC.World.News.de | BBC World News | 71 programmi
+NO  BBC.four.de | BBC four | 14 programmi
+NO  BR.de | BR | 67 programmi
+NO  Beate-Uhse.TV.de | Beate-Uhse.TV | 16 programmi
+NO  Belgien.1.de | Belgien 1 | 74 programmi
+NO  Bergblick.de | Bergblick | 53 programmi
+SI  Bibel.TV.de | Bibel TV | 72 programmi
 NO  Bloomberg.Europe.TV.de | Bloomberg Europe TV | 56 programmi
 NO  Bon.Gusto.de | Bon Gusto | 75 programmi
-NO  CNBC.de | CNBC | 60 programmi
-NO  CNN.International.de | CNN International | 58 programmi
+NO  CNBC.de | CNBC | 57 programmi
+NO  CNN.International.de | CNN International | 61 programmi
 NO  CNN.Türk.de | CNN Türk | 20 programmi
 NO  CRIME.+.INVESTIGATION.de | CRIME + INVESTIGATION | 50 programmi
 NO  Canal+.Cinéma.de | Canal+ Cinéma | 25 programmi
-NO  Canal+.Sport.de | Canal+ Sport | 25 programmi
-NO  Canal+.de | Canal+ | 50 programmi
-NO  Canale.5.de | Canale 5 | 56 programmi
-NO  Cartoon.Network.de | Cartoon Network | 176 programmi
-NO  Cartoonito.de | Cartoonito | 195 programmi
-NO  Classica.de | Classica | 42 programmi
-SI  Comedy.Central.de | Comedy Central | 96 programmi
-SI  Curiosity.Channel.de | Curiosity Channel | 48 programmi
-NO  DAZN.1.de | DAZN 1 | 19 programmi
-NO  DAZN.2.de | DAZN 2 | 22 programmi
-NO  DAZN.de | DAZN | 27 programmi
-SI  DELUXE.MUSIC.de | DELUXE MUSIC | 20 programmi
-NO  DF1.de | DF1 | 46 programmi
-NO  DFB.Play.de | DFB Play | 25 programmi
-SI  DMAX.de | DMAX | 41 programmi
-SI  DMF.de | DMF | 30 programmi
-SI  DOKUSAT.de | DOKUSAT | 30 programmi
-NO  DR1.de | DR1 | 45 programmi
-NO  DR2.de | DR2 | 38 programmi
-SI  Das.Erste.de | Das Erste | 59 programmi
+NO  Canal+.Sport.de | Canal+ Sport | 26 programmi
+NO  Canal+.de | Canal+ | 48 programmi
+NO  Canale.5.de | Canale 5 | 52 programmi
+NO  Cartoon.Network.de | Cartoon Network | 173 programmi
+NO  Cartoonito.de | Cartoonito | 187 programmi
+NO  Classica.de | Classica | 41 programmi
+SI  Comedy.Central.de | Comedy Central | 97 programmi
+SI  Curiosity.Channel.de | Curiosity Channel | 50 programmi
+NO  DAZN.1.de | DAZN 1 | 23 programmi
+NO  DAZN.2.de | DAZN 2 | 27 programmi
+NO  DAZN.de | DAZN | 29 programmi
+SI  DELUXE.MUSIC.de | DELUXE MUSIC | 15 programmi
+NO  DF1.de | DF1 | 44 programmi
+NO  DFB.Play.de | DFB Play | 36 programmi
+SI  DMAX.de | DMAX | 37 programmi
+SI  DMF.de | DMF | 28 programmi
+SI  DOKUSAT.de | DOKUSAT | 28 programmi
+NO  DR1.de | DR1 | 48 programmi
+NO  DR2.de | DR2 | 36 programmi
+SI  Das.Erste.de | Das Erste | 61 programmi
 NO  Discovery.HD.de | Discovery HD | 45 programmi
-NO  Disney.Channel.de | Disney Channel | 55 programmi
-SI  Dokusat.de | Dokusat | 35 programmi
+NO  Disney.Channel.de | Disney Channel | 76 programmi
+SI  Dokusat.de | Dokusat | 28 programmi
 NO  EXTREME.SPORTS.de | EXTREME SPORTS | 28 programmi
-NO  Euro.D.de | Euro D | 18 programmi
-NO  Euro.Star.de | Euro Star | 18 programmi
-NO  Eurosport.1.de | Eurosport 1 | 24 programmi
-NO  Eurosport.2.de | Eurosport 2 | 31 programmi
+NO  Euro.D.de | Euro D | 20 programmi
+NO  Euro.Star.de | Euro Star | 17 programmi
+NO  Eurosport.1.de | Eurosport 1 | 29 programmi
+NO  Eurosport.2.de | Eurosport 2 | 32 programmi
 NO  Fashion.TV.de | Fashion TV | 77 programmi
-NO  Fix.&.Foxi.de | Fix & Foxi | 103 programmi
-NO  France.2.de | France 2 | 59 programmi
-NO  France.24.(engl.).de | France 24 (engl.) | 174 programmi
-NO  France.24.(franz.).de | France 24 (franz.) | 144 programmi
-NO  France.3.de | France 3 | 101 programmi
-NO  France.4.de | France 4 | 105 programmi
-NO  France.5.de | France 5 | 105 programmi
-NO  GEO.Television.de | GEO Television | 46 programmi
-NO  Goldstar.TV.de | Goldstar TV | 37 programmi
-NO  Gute.Laune.TV.de | Gute Laune TV | 19 programmi
+NO  Fix.&.Foxi.de | Fix & Foxi | 104 programmi
+NO  France.2.de | France 2 | 58 programmi
+NO  France.24.(engl.).de | France 24 (engl.) | 198 programmi
+NO  France.24.(franz.).de | France 24 (franz.) | 150 programmi
+NO  France.3.de | France 3 | 110 programmi
+NO  France.4.de | France 4 | 131 programmi
+NO  France.5.de | France 5 | 93 programmi
+NO  GEO.Television.de | GEO Television | 44 programmi
+NO  Goldstar.TV.de | Goldstar TV | 35 programmi
+NO  Gute.Laune.TV.de | Gute Laune TV | 17 programmi
 SI  HR.de | HR | 53 programmi
 SI  HSE.Extra.de | HSE Extra | 39 programmi
 SI  HSE.de | HSE | 39 programmi
-SI  Hamburg.1.de | Hamburg 1 | 88 programmi
-NO  Heimatkanal.de | Heimatkanal | 39 programmi
-NO  Home.&.Garden.TV.de | Home & Garden TV | 66 programmi
-NO  Jukebox.de | Jukebox | 14 programmi
-NO  K-TV.de | K-TV | 74 programmi
-SI  KIKA.de | KIKA | 47 programmi
-NO  Kanal.7.Int.de | Kanal 7 Int | 23 programmi
-NO  KinoweltTV.de | KinoweltTV | 22 programmi
-NO  LEIPZIG.FERNSEHEN.de | LEIPZIG FERNSEHEN | 79 programmi
-NO  LUST.PUR.de | LUST PUR | 31 programmi
+SI  Hamburg.1.de | Hamburg 1 | 80 programmi
+NO  Heimatkanal.de | Heimatkanal | 37 programmi
+NO  Home.&.Garden.TV.de | Home & Garden TV | 58 programmi
+NO  Jukebox.de | Jukebox | 13 programmi
+NO  K-TV.de | K-TV | 67 programmi
+SI  KIKA.de | KIKA | 65 programmi
+NO  Kanal.7.Int.de | Kanal 7 Int | 25 programmi
+NO  KinoweltTV.de | KinoweltTV | 23 programmi
+NO  LEIPZIG.FERNSEHEN.de | LEIPZIG FERNSEHEN | 81 programmi
+NO  LUST.PUR.de | LUST PUR | 20 programmi
 NO  MDR.de | MDR | 54 programmi
-NO  MS.Sport.de | MS Sport | 19 programmi
-SI  MTV.de | MTV | 73 programmi
-NO  Marco.Polo.TV.de | Marco Polo TV | 72 programmi
-NO  Mezzo.de | Mezzo | 33 programmi
-SI  More.than.Sports.TV.de | More than Sports TV | 29 programmi
-SI  Motorvision.TV.de | Motorvision TV | 69 programmi
-SI  N24.DOKU.de | N24 DOKU | 60 programmi
+NO  MS.Sport.de | MS Sport | 17 programmi
+SI  MTV.de | MTV | 70 programmi
+NO  Marco.Polo.TV.de | Marco Polo TV | 74 programmi
+NO  Mezzo.de | Mezzo | 31 programmi
+SI  More.than.Sports.TV.de | More than Sports TV | 26 programmi
+SI  Motorvision+.de | Motorvision+ | 57 programmi
+SI  Motorvision.TV.de | Motorvision TV | 57 programmi
+SI  N24.DOKU.de | N24 DOKU | 51 programmi
 NO  NAT.GEO.WILD.de | NAT GEO WILD | 51 programmi
-NO  NDR.de | NDR | 57 programmi
-NO  NHK.World.TV.de | NHK World TV | 112 programmi
-SI  NITRO.de | NITRO | 38 programmi
-NO  NOW.US.de | NOW US | 12 programmi
-NO  Nat.Geo.HD.de | Nat Geo HD | 51 programmi
-NO  Nautical.Channel.de | Nautical Channel | 69 programmi
-SI  Nick.Jr..de | Nick Jr. | 120 programmi
+NO  NDR.de | NDR | 61 programmi
+NO  NHK.World.TV.de | NHK World TV | 116 programmi
+SI  NITRO.de | NITRO | 42 programmi
+NO  NOW.US.de | NOW US | 7 programmi
+NO  Nat.Geo.HD.de | Nat Geo HD | 52 programmi
+NO  Nautical.Channel.de | Nautical Channel | 71 programmi
+SI  Nick.Jr..de | Nick Jr. | 134 programmi
 SI  Nicktoons.de | Nicktoons | 117 programmi
-SI  ONE.de | ONE | 43 programmi
-NO  ORF.1.de | ORF 1 | 69 programmi
-NO  ORF.2.de | ORF 2 | 62 programmi
-NO  ORF.III.de | ORF III | 43 programmi
-NO  ORF.SPORT.+.de | ORF SPORT + | 42 programmi
-SI  PHOENIX.de | PHOENIX | 50 programmi
-NO  PULS.4.de | PULS 4 | 31 programmi
-NO  PULS.acht.de | PULS acht | 45 programmi
-NO  Playboy.TV.de | Playboy TV | 111 programmi
-SI  ProSieben.Fun.de | ProSieben Fun | 37 programmi
-SI  ProSieben.MAXX.de | ProSieben MAXX | 70 programmi
-SI  ProSieben.de | ProSieben | 47 programmi
+SI  ONE.de | ONE | 41 programmi
+NO  ORF.1.de | ORF 1 | 68 programmi
+NO  ORF.2.de | ORF 2 | 72 programmi
+NO  ORF.III.de | ORF III | 40 programmi
+NO  ORF.SPORT.+.de | ORF SPORT + | 47 programmi
+SI  PHOENIX.de | PHOENIX | 41 programmi
+NO  PULS.4.de | PULS 4 | 40 programmi
+NO  PULS.acht.de | PULS acht | 53 programmi
+NO  Playboy.TV.de | Playboy TV | 120 programmi
+SI  ProSieben.Fun.de | ProSieben Fun | 27 programmi
+SI  ProSieben.MAXX.de | ProSieben MAXX | 68 programmi
+SI  ProSieben.de | ProSieben | 45 programmi
 SI  QVC.de | QVC | 39 programmi
 NO  QVC2.de | QVC2 | 39 programmi
-NO  RBB.de | RBB | 53 programmi
-SI  RTL.Crime.de | RTL Crime | 53 programmi
-SI  RTL.Living.de | RTL Living | 44 programmi
-SI  RTL.Passion.de | RTL Passion | 70 programmi
-SI  RTL.de | RTL | 31 programmi
-SI  RTLZWEI.de | RTLZWEI | 27 programmi
-SI  RTLup.de | RTLup | 55 programmi
+NO  RBB.de | RBB | 56 programmi
+SI  RTL.Crime.de | RTL Crime | 50 programmi
+SI  RTL.Living.de | RTL Living | 42 programmi
+SI  RTL.Passion.de | RTL Passion | 64 programmi
+SI  RTL.de | RTL | 25 programmi
+SI  RTLZWEI.de | RTLZWEI | 29 programmi
+SI  RTLup.de | RTLup | 45 programmi
 SI  RiC.de | RiC | 60 programmi
-NO  Rocket.Beans.TV.de | Rocket Beans TV | 21 programmi
-NO  Romance.TV.de | Romance TV | 30 programmi
-SI  SAT.1.Gold.de | SAT.1 Gold | 53 programmi
-NO  SAT.1.de | SAT.1 | 36 programmi
-NO  SAT.1.emotions.de | SAT.1 emotions | 41 programmi
-SI  SPORT1+.de | SPORT1+ | 31 programmi
+NO  Rocket.Beans.TV.de | Rocket Beans TV | 17 programmi
+NO  Romance.TV.de | Romance TV | 31 programmi
+SI  SAT.1.Gold.de | SAT.1 Gold | 47 programmi
+NO  SAT.1.de | SAT.1 | 32 programmi
+NO  SAT.1.emotions.de | SAT.1 emotions | 46 programmi
+SI  SPORT1+.de | SPORT1+ | 36 programmi
 SI  SPORT1.de | SPORT1 | 21 programmi
-SI  SRF.1.de | SRF 1 | 54 programmi
-SI  SRF.zwei.de | SRF zwei | 43 programmi
-NO  STAR.TV.de | STAR TV | 36 programmi
-NO  SUPER.RTL.de | SUPER RTL | 71 programmi
-NO  SWR/SR.de | SWR/SR | 53 programmi
-NO  Servus.TV.Österreich.de | Servus TV Österreich | 48 programmi
-NO  Show.Turk.de | Show Turk | 18 programmi
+SI  SRF.1.de | SRF 1 | 56 programmi
+SI  SRF.zwei.de | SRF zwei | 42 programmi
+NO  STAR.TV.de | STAR TV | 38 programmi
+NO  SUPER.RTL.de | SUPER RTL | 90 programmi
+NO  SWR/SR.de | SWR/SR | 52 programmi
+NO  Servus.TV.Österreich.de | Servus TV Österreich | 53 programmi
+NO  Show.Turk.de | Show Turk | 19 programmi
 NO  Silverline.de | Silverline | 26 programmi
 NO  Sky.Atlantic.HD.de | Sky Atlantic HD | 44 programmi
-NO  Sky.Cinema.Action.HD.de | Sky Cinema Action HD | 24 programmi
+NO  Sky.Cinema.Action.HD.de | Sky Cinema Action HD | 23 programmi
 NO  Sky.Cinema.Classics.HD.de | Sky Cinema Classics HD | 22 programmi
-NO  Sky.Cinema.Family.HD.de | Sky Cinema Family HD | 22 programmi
+NO  Sky.Cinema.Family.HD.de | Sky Cinema Family HD | 23 programmi
 NO  Sky.Cinema.Highlights.HD.de | Sky Cinema Highlights HD | 21 programmi
-NO  Sky.Cinema.Premiere.HD.de | Sky Cinema Premiere HD | 20 programmi
+NO  Sky.Cinema.Premiere.HD.de | Sky Cinema Premiere HD | 21 programmi
 NO  Sky.Crime.de | Sky Crime | 50 programmi
 NO  Sky.Documentaries.de | Sky Documentaries | 45 programmi
 NO  Sky.Krimi.de | Sky Krimi | 42 programmi
 NO  Sky.Nature.de | Sky Nature | 43 programmi
-NO  Sky.One.de | Sky One | 54 programmi
+NO  Sky.One.de | Sky One | 52 programmi
 NO  Sky.Replay.HD.de | Sky Replay HD | 10 programmi
-NO  Sky.Showcase.HD.de | Sky Showcase HD | 45 programmi
-NO  Sky.Sport.1.de | Sky Sport 1 | 4 programmi
+NO  Sky.Showcase.HD.de | Sky Showcase HD | 48 programmi
+NO  Sky.Sport.1.de | Sky Sport 1 | 6 programmi
 NO  Sky.Sport.10.de | Sky Sport 10 | 10 programmi
 NO  Sky.Sport.2.de | Sky Sport 2 | 10 programmi
 NO  Sky.Sport.3.de | Sky Sport 3 | 6 programmi
@@ -162,94 +163,95 @@ NO  Sky.Sport.6.de | Sky Sport 6 | 10 programmi
 NO  Sky.Sport.7.de | Sky Sport 7 | 10 programmi
 NO  Sky.Sport.8.de | Sky Sport 8 | 10 programmi
 NO  Sky.Sport.9.de | Sky Sport 9 | 10 programmi
-NO  Sky.Sport.Austria.1.HD.de | Sky Sport Austria 1 HD | 36 programmi
-NO  Sky.Sport.Austria.2.HD.de | Sky Sport Austria 2 HD | 10 programmi
-NO  Sky.Sport.Austria.3.HD.de | Sky Sport Austria 3 HD | 8 programmi
-NO  Sky.Sport.Austria.4.HD.de | Sky Sport Austria 4 HD | 6 programmi
+NO  Sky.Sport.Austria.1.HD.de | Sky Sport Austria 1 HD | 39 programmi
+NO  Sky.Sport.Austria.2.HD.de | Sky Sport Austria 2 HD | 12 programmi
+NO  Sky.Sport.Austria.3.HD.de | Sky Sport Austria 3 HD | 10 programmi
+NO  Sky.Sport.Austria.4.HD.de | Sky Sport Austria 4 HD | 9 programmi
 NO  Sky.Sport.Austria.5.HD.de | Sky Sport Austria 5 HD | 10 programmi
 NO  Sky.Sport.Austria.6.HD.de | Sky Sport Austria 6 HD | 10 programmi
 NO  Sky.Sport.Austria.7.HD.de | Sky Sport Austria 7 HD | 10 programmi
-NO  Sky.Sport.Austria.de | Sky Sport Austria | 38 programmi
-NO  Sky.Sport.Bundesliga.1.de | Sky Sport Bundesliga 1 | 11 programmi
+NO  Sky.Sport.Austria.de | Sky Sport Austria | 41 programmi
+NO  Sky.Sport.Bundesliga.1.de | Sky Sport Bundesliga 1 | 13 programmi
 NO  Sky.Sport.Bundesliga.10.de | Sky Sport Bundesliga 10 | 10 programmi
-NO  Sky.Sport.Bundesliga.2.de | Sky Sport Bundesliga 2 | 17 programmi
-NO  Sky.Sport.Bundesliga.3.de | Sky Sport Bundesliga 3 | 15 programmi
+NO  Sky.Sport.Bundesliga.2.de | Sky Sport Bundesliga 2 | 19 programmi
+NO  Sky.Sport.Bundesliga.3.de | Sky Sport Bundesliga 3 | 16 programmi
 NO  Sky.Sport.Bundesliga.4.de | Sky Sport Bundesliga 4 | 15 programmi
 NO  Sky.Sport.Bundesliga.5.de | Sky Sport Bundesliga 5 | 15 programmi
-NO  Sky.Sport.Bundesliga.6.de | Sky Sport Bundesliga 6 | 13 programmi
+NO  Sky.Sport.Bundesliga.6.de | Sky Sport Bundesliga 6 | 12 programmi
 NO  Sky.Sport.Bundesliga.7.de | Sky Sport Bundesliga 7 | 13 programmi
 NO  Sky.Sport.Bundesliga.8.de | Sky Sport Bundesliga 8 | 10 programmi
 NO  Sky.Sport.Bundesliga.9.de | Sky Sport Bundesliga 9 | 10 programmi
-NO  Sky.Sport.Bundesliga.UHD.de | Sky Sport Bundesliga UHD | 21 programmi
-NO  Sky.Sport.Bundesliga.de | Sky Sport Bundesliga | 32 programmi
-SI  Sky.Sport.F1.de | Sky Sport F1 | 33 programmi
-SI  Sky.Sport.Golf.de | Sky Sport Golf | 30 programmi
-SI  Sky.Sport.Mix.de | Sky Sport Mix | 38 programmi
+NO  Sky.Sport.Bundesliga.UHD.de | Sky Sport Bundesliga UHD | 16 programmi
+NO  Sky.Sport.Bundesliga.de | Sky Sport Bundesliga | 35 programmi
+SI  Sky.Sport.F1.de | Sky Sport F1 | 35 programmi
+SI  Sky.Sport.Golf.de | Sky Sport Golf | 18 programmi
+SI  Sky.Sport.Mix.de | Sky Sport Mix | 45 programmi
 SI  Sky.Sport.News.de | Sky Sport News | 44 programmi
-NO  Sky.Sport.Premier.League.de | Sky Sport Premier League | 35 programmi
-SI  Sky.Sport.Tennis.de | Sky Sport Tennis | 20 programmi
-SI  Sky.Sport.Top.Event.de | Sky Sport Top Event | 28 programmi
-NO  Sky.Sport.UHD.de | Sky Sport UHD | 13 programmi
-SI  Sonnenklar.TV.de | Sonnenklar.TV | 38 programmi
-NO  Spiegel.Geschichte.de | Spiegel Geschichte | 47 programmi
-NO  Sport.1.-.myTeamTV.de | Sport 1 - myTeamTV | 11 programmi
+NO  Sky.Sport.Premier.League.de | Sky Sport Premier League | 40 programmi
+SI  Sky.Sport.Tennis.de | Sky Sport Tennis | 18 programmi
+SI  Sky.Sport.Top.Event.de | Sky Sport Top Event | 29 programmi
+NO  Sky.Sport.UHD.de | Sky Sport UHD | 20 programmi
+SI  Sonnenklar.TV.de | Sonnenklar.TV | 55 programmi
+NO  Spiegel.Geschichte.de | Spiegel Geschichte | 46 programmi
+NO  Sport.1.-.myTeamTV.de | Sport 1 - myTeamTV | 12 programmi
 NO  Sport.10.-.myTeamTV.de | Sport 10 - myTeamTV | 12 programmi
-NO  Sport.11.-.myTeamTV.de | Sport 11 - myTeamTV | 11 programmi
-NO  Sport.12.-.myTeamTV.de | Sport 12 - myTeamTV | 11 programmi
-NO  Sport.13.-.myTeamTV.de | Sport 13 - myTeamTV | 11 programmi
-NO  Sport.14.-.myTeamTV.de | Sport 14 - myTeamTV | 11 programmi
-NO  Sport.15.-.myTeamTV.de | Sport 15 - myTeamTV | 11 programmi
-NO  Sport.16.-.myTeamTV.de | Sport 16 - myTeamTV | 11 programmi
-NO  Sport.17.-.myTeamTV.de | Sport 17 - myTeamTV | 11 programmi
+NO  Sport.11.-.myTeamTV.de | Sport 11 - myTeamTV | 12 programmi
+NO  Sport.12.-.myTeamTV.de | Sport 12 - myTeamTV | 12 programmi
+NO  Sport.13.-.myTeamTV.de | Sport 13 - myTeamTV | 12 programmi
+NO  Sport.14.-.myTeamTV.de | Sport 14 - myTeamTV | 12 programmi
+NO  Sport.15.-.myTeamTV.de | Sport 15 - myTeamTV | 12 programmi
+NO  Sport.16.-.myTeamTV.de | Sport 16 - myTeamTV | 12 programmi
+NO  Sport.17.-.myTeamTV.de | Sport 17 - myTeamTV | 12 programmi
 NO  Sport.18.-.myTeamTV.de | Sport 18 - myTeamTV | 12 programmi
-NO  Sport.2.-.myTeamTV.de | Sport 2 - myTeamTV | 11 programmi
+NO  Sport.2.-.myTeamTV.de | Sport 2 - myTeamTV | 13 programmi
 NO  Sport.3.-.myTeamTV.de | Sport 3 - myTeamTV | 12 programmi
 NO  Sport.4.-.myTeamTV.de | Sport 4 - myTeamTV | 12 programmi
 NO  Sport.5.-.myTeamTV.de | Sport 5 - myTeamTV | 12 programmi
 NO  Sport.6.-.myTeamTV.de | Sport 6 - myTeamTV | 12 programmi
-NO  Sport.7.-.myTeamTV.de | Sport 7 - myTeamTV | 11 programmi
-NO  Sport.8.-.myTeamTV.de | Sport 8 - myTeamTV | 11 programmi
-NO  Sport.9.-.myTeamTV.de | Sport 9 - myTeamTV | 11 programmi
-NO  SportDigital1+.de | SportDigital1+ | 31 programmi
-NO  SyFy.de | SyFy | 48 programmi
+NO  Sport.7.-.myTeamTV.de | Sport 7 - myTeamTV | 12 programmi
+NO  Sport.8.-.myTeamTV.de | Sport 8 - myTeamTV | 12 programmi
+NO  Sport.9.-.myTeamTV.de | Sport 9 - myTeamTV | 12 programmi
+NO  SportDigital1+.de | SportDigital1+ | 36 programmi
+NO  SyFy.de | SyFy | 49 programmi
 SI  TLC.de | TLC | 51 programmi
-NO  TOGGO.plus.de | TOGGO plus | 79 programmi
-NO  TV2.de | TV2 | 36 programmi
-NO  TV5.Monde.de | TV5 Monde | 83 programmi
-SI  Tele.5.de | Tele 5 | 32 programmi
-NO  The.HISTORY.Channel.de | The HISTORY Channel | 39 programmi
-NO  Top.Serien.de | Top Serien | 56 programmi
+NO  TOGGO.plus.de | TOGGO plus | 96 programmi
+NO  TV2.de | TV2 | 40 programmi
+NO  TV5.Monde.de | TV5 Monde | 86 programmi
+SI  Tele.5.de | Tele 5 | 30 programmi
+NO  The.HISTORY.Channel.de | The HISTORY Channel | 40 programmi
+NO  Top.Serien.de | Top Serien | 59 programmi
 NO  Trace.TV.de | Trace TV | 21 programmi
-NO  Turkmax.Gurme.de | Turkmax Gurme | 93 programmi
-NO  UHD1.de | UHD1 | 28 programmi
-NO  Universal.Channel.HD.de | Universal Channel HD | 56 programmi
-SI  VOX.de | VOX | 39 programmi
-SI  VOXup.de | VOXup | 44 programmi
-SI  WDR.de | WDR | 57 programmi
-SI  WELT.de | WELT | 79 programmi
-NO  Warner.TV.Comedy.de | Warner TV Comedy | 91 programmi
-NO  Warner.TV.Film.de | Warner TV Film | 25 programmi
-NO  Warner.TV.Serie.de | Warner TV Serie | 47 programmi
-SI  Welt.der.Wunder.TV.de | Welt der Wunder TV | 37 programmi
-SI  ZDF.de | ZDF | 68 programmi
-SI  ZDFinfo.de | ZDFinfo | 56 programmi
-SI  ZDFneo.de | ZDFneo | 44 programmi
+NO  Turkmax.Gurme.de | Turkmax Gurme | 90 programmi
+NO  UHD1.de | UHD1 | 23 programmi
+NO  Universal.Channel.HD.de | Universal Channel HD | 53 programmi
+SI  VOX.de | VOX | 37 programmi
+SI  VOXup.de | VOXup | 46 programmi
+SI  WDR.de | WDR | 56 programmi
+SI  WELT.de | WELT | 81 programmi
+NO  Warner.TV.Comedy.de | Warner TV Comedy | 88 programmi
+NO  Warner.TV.Film.de | Warner TV Film | 23 programmi
+NO  Warner.TV.Serie.de | Warner TV Serie | 48 programmi
+SI  Welt.der.Wunder.TV.de | Welt der Wunder TV | 39 programmi
+SI  ZDF.de | ZDF | 67 programmi
+SI  ZDFinfo.de | ZDFinfo | 54 programmi
+SI  ZDFneo.de | ZDFneo | 39 programmi
 NO  eSports1.de | eSports1 | 8 programmi
 NO  eSportsONE.de | eSportsONE | 8 programmi
-NO  euronews.(ger).de | euronews (ger) | 171 programmi
-SI  kabel.eins.Doku.de | kabel eins Doku | 49 programmi
-NO  kabel.eins.classics.de | kabel eins classics | 21 programmi
-SI  kabel.eins.de | kabel eins | 45 programmi
-NO  münchen.tv.de | münchen.tv | 98 programmi
-NO  nick.de | nick | 79 programmi
-SI  ntv.de | ntv | 68 programmi
-NO  oe24.TV.de | oe24.TV | 35 programmi
-SI  sixx.de | sixx | 50 programmi
-NO  sky.showcase.de | sky showcase | 45 programmi
-NO  sportdigital.Fussball.de | sportdigital Fussball | 26 programmi
-SI  tagesschau24.de | tagesschau24 | 78 programmi
+NO  euronews.(ger).de | euronews (ger) | 174 programmi
+SI  kabel.eins.Doku.de | kabel eins Doku | 48 programmi
+NO  kabel.eins.classics.de | kabel eins classics | 19 programmi
+SI  kabel.eins.de | kabel eins | 42 programmi
+NO  münchen.tv.de | münchen.tv | 83 programmi
+NO  nick.de | nick | 91 programmi
+SI  ntv.de | ntv | 74 programmi
+NO  oe24.TV.de | oe24.TV | 50 programmi
+SI  sixx.de | sixx | 43 programmi
+NO  sky.showcase.de | sky showcase | 48 programmi
+NO  sportdigital.Fussball.de | sportdigital Fussball | 25 programmi
+SI  tagesschau24.de | tagesschau24 | 68 programmi
 NO  travelxp.4K.de | travelxp 4K | 77 programmi
-NO  tv.berlin.de | tv.berlin | 81 programmi
+NO  tv-media.PULS.24.de | PULS 24 | 5 programmi
+NO  tv.berlin.de | tv.berlin | 74 programmi
 
 == Canali delle PLAYLIST senza guida (per nome) ==
 90210
