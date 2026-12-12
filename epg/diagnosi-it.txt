@@ -2,155 +2,155 @@ Guida: 150 canali con programmi nella finestra; scelti: 76
 
 == Canali della GUIDA (con programmi) e se agganciati ==
 SI  20.it | 20 | 42 programmi
-SI  27.Twentyseven.it | 27 Twentyseven | 43 programmi
-NO  ACI.Sport.Tv.it | ACI Sport Tv | 40 programmi
-NO  Al.Jazeera.Intl..HD.it | Al Jazeera Intl. HD | 58 programmi
-NO  Bloomberg.it | Bloomberg | 47 programmi
-SI  Boing.it | Boing | 155 programmi
-NO  Boomerang.it | Boomerang | 169 programmi
-SI  CACCIA.e.Pesca.it | CACCIA e Pesca | 79 programmi
-NO  CNBC.HD.it | CNBC HD | 61 programmi
-NO  CNN.Intl..it | CNN Intl. | 50 programmi
+SI  27.Twentyseven.it | 27 Twentyseven | 41 programmi
+NO  ACI.Sport.Tv.it | ACI Sport Tv | 41 programmi
+NO  Al.Jazeera.Intl..HD.it | Al Jazeera Intl. HD | 59 programmi
+NO  Bloomberg.it | Bloomberg | 52 programmi
+SI  Boing.it | Boing | 150 programmi
+NO  Boomerang.it | Boomerang | 170 programmi
+SI  CACCIA.e.Pesca.it | CACCIA e Pesca | 77 programmi
+NO  CNBC.HD.it | CNBC HD | 57 programmi
+NO  CNN.Intl..it | CNN Intl. | 58 programmi
 SI  Caccia.e.PESCA.it | Caccia e PESCA | 62 programmi
 SI  Canale.5.it | Canale 5 | 48 programmi
-SI  Cartoon.Network.it | Cartoon Network | 162 programmi
-SI  Cartoonito.it | Cartoonito | 190 programmi
-SI  Cine34.it | Cine34 | 22 programmi
-SI  Class.CNBC.it | Class CNBC | 19 programmi
-NO  Classica.HD.it | Classica HD | 32 programmi
-SI  Comedy.Central.it | Comedy Central | 73 programmi
-NO  DAZN.1.it.it | DAZN 1 | 19 programmi
+SI  Cartoon.Network.it | Cartoon Network | 164 programmi
+SI  Cartoonito.it | Cartoonito | 178 programmi
+SI  Cine34.it | Cine34 | 25 programmi
+SI  Class.CNBC.it | Class CNBC | 89 programmi
+NO  Classica.HD.it | Classica HD | 34 programmi
+SI  Comedy.Central.it | Comedy Central | 67 programmi
+NO  DAZN.1.it.it | DAZN 1 | 17 programmi
 NO  DAZN.2.it.it | DAZN 2 | 7 programmi
-SI  DMAX.it | DMAX | 41 programmi
-NO  DeAJunior.it | DeAJunior | 237 programmi
-SI  DeAKids.it | DeAKids | 160 programmi
-SI  Deejay.TV.it | Deejay TV | 16 programmi
-SI  Discovery.Channel.it | Discovery Channel | 29 programmi
-SI  EQUtv.it | EQUtv | 19 programmi
-NO  Eurosport.2.Italia.it | Eurosport 2 Italia | 25 programmi
-NO  Eurosport.Italia.it | Eurosport Italia | 35 programmi
-SI  Focus.it | Focus | 42 programmi
-SI  Food.Network.it | Food Network | 63 programmi
-NO  Fox.Business.it | Fox Business | 56 programmi
-NO  Fox.News.it | Fox News | 27 programmi
-NO  France.24.English.HD.it | France 24 English HD | 151 programmi
-NO  France.24.Francais.HD.it | France 24 Francais HD | 146 programmi
-SI  Gambero.Rosso.HD.it | Gambero Rosso HD | 78 programmi
+SI  DMAX.it | DMAX | 48 programmi
+NO  DeAJunior.it | DeAJunior | 257 programmi
+SI  DeAKids.it | DeAKids | 159 programmi
+SI  Deejay.TV.it | Deejay TV | 15 programmi
+SI  Discovery.Channel.it | Discovery Channel | 26 programmi
+SI  EQUtv.it | EQUtv | 17 programmi
+NO  Eurosport.2.Italia.it | Eurosport 2 Italia | 32 programmi
+NO  Eurosport.Italia.it | Eurosport Italia | 39 programmi
+SI  Focus.it | Focus | 41 programmi
+SI  Food.Network.it | Food Network | 62 programmi
+NO  Fox.Business.it | Fox Business | 58 programmi
+NO  Fox.News.it | Fox News | 24 programmi
+NO  France.24.English.HD.it | France 24 English HD | 163 programmi
+NO  France.24.Francais.HD.it | France 24 Francais HD | 152 programmi
+SI  Gambero.Rosso.HD.it | Gambero Rosso HD | 76 programmi
 SI  Giallo.TV.it | Giallo TV | 32 programmi
-SI  HGTV.it | HGTV | 43 programmi
-NO  History.it | History | 38 programmi
-SI  Horse.TV.HD.it | Horse TV HD | 55 programmi
-SI  Iris.it | Iris | 21 programmi
-SI  Italia.1.it | Italia 1 | 53 programmi
-SI  Italia.2.it | Italia 2 | 74 programmi
+SI  HGTV.it | HGTV | 42 programmi
+NO  History.it | History | 39 programmi
+SI  Horse.TV.HD.it | Horse TV HD | 57 programmi
+SI  Iris.it | Iris | 17 programmi
+SI  Italia.1.it | Italia 1 | 57 programmi
+SI  Italia.2.it | Italia 2 | 79 programmi
 SI  LA7.CINEMA.it | LA7 CINEMA | 25 programmi
 SI  LA7.HD.it | LA7 HD | 46 programmi
 SI  LA7D.it | LA7D | 25 programmi
-SI  La.5.it | La 5 | 42 programmi
-NO  MTV.HD.it | MTV HD | 61 programmi
-SI  Mediaset.Extra.it | Mediaset Extra | 28 programmi
-SI  Mediaset.Italia.-.America.it | Mediaset Italia - America | 45 programmi
-SI  Mediaset.Italia.-.Australia.e.Asia.it | Mediaset Italia - Australia e Asia | 45 programmi
-SI  Mediaset.Italia.-.Europa.e.Africa.it | Mediaset Italia - Europa e Africa | 49 programmi
-SI  Milan.TV.it | Milan TV | 6 programmi
-SI  Motor.Trend.it | Motor Trend | 34 programmi
-NO  NHK.World.TV.HD.it | NHK World TV HD | 101 programmi
+SI  La.5.it | La 5 | 35 programmi
+NO  MTV.HD.it | MTV HD | 54 programmi
+SI  Mediaset.Extra.it | Mediaset Extra | 32 programmi
+SI  Mediaset.Italia.-.America.it | Mediaset Italia - America | 53 programmi
+SI  Mediaset.Italia.-.Australia.e.Asia.it | Mediaset Italia - Australia e Asia | 50 programmi
+SI  Mediaset.Italia.-.Europa.e.Africa.it | Mediaset Italia - Europa e Africa | 56 programmi
+SI  Milan.TV.it | Milan TV | 17 programmi
+SI  Motor.Trend.it | Motor Trend | 42 programmi
+NO  NHK.World.TV.HD.it | NHK World TV HD | 116 programmi
 SI  Nick.Jr.it | Nick Jr | 101 programmi
-SI  Nickelodeon.it | Nickelodeon | 136 programmi
-SI  Nove.it | Nove | 31 programmi
-SI  R101tv.it | R101tv | 255 programmi
-SI  RADIOFRECCIA.HD.it | RADIOFRECCIA HD | 12 programmi
-SI  RADIONORBA.TV.it | RADIONORBA TV | 31 programmi
-NO  RAI.Sport...227.it | RAI Sport   227 | 36 programmi
+SI  Nickelodeon.it | Nickelodeon | 120 programmi
+SI  Nove.it | Nove | 30 programmi
+SI  R101tv.it | R101tv | 202 programmi
+SI  RADIOFRECCIA.HD.it | RADIOFRECCIA HD | 13 programmi
+SI  RADIONORBA.TV.it | RADIONORBA TV | 27 programmi
+NO  RAI.Sport...227.it | RAI Sport   227 | 28 programmi
 NO  RMC.it | RMC | 7 programmi
-SI  RTL.102.5.HD.it | RTL 102.5 HD | 19 programmi
-SI  Radio.Italia.TV.HD.it | Radio Italia TV HD | 17 programmi
+SI  RTL.102.5.HD.it | RTL 102.5 HD | 18 programmi
+SI  Radio.Italia.TV.HD.it | Radio Italia TV HD | 16 programmi
 NO  Radio.Italia.Trend.Tv.HD.it | Radio Italia Trend Tv HD | 4 programmi
-NO  Rai.1.HD..101.it | Rai 1 HD  101 | 51 programmi
-NO  Rai.2.HD..102.it | Rai 2 HD  102 | 59 programmi
-NO  Rai.3.HD..103.it | Rai 3 HD  103 | 63 programmi
-NO  Rai.4..5021.it | Rai 4  5021 | 40 programmi
+NO  Rai.1.HD..101.it | Rai 1 HD  101 | 54 programmi
+NO  Rai.2.HD..102.it | Rai 2 HD  102 | 50 programmi
+NO  Rai.3.HD..103.it | Rai 3 HD  103 | 55 programmi
+NO  Rai.4..5021.it | Rai 4  5021 | 42 programmi
 NO  Rai.5..5023.it | Rai 5  5023 | 43 programmi
-NO  Rai.Gulp..5042.it | Rai Gulp  5042 | 115 programmi
-NO  Rai.Movie..5024.it | Rai Movie  5024 | 20 programmi
-NO  Rai.News.24..508.it | Rai News 24  508 | 110 programmi
-NO  Rai.Premium..5025.it | Rai Premium  5025 | 30 programmi
+NO  Rai.Gulp..5042.it | Rai Gulp  5042 | 130 programmi
+NO  Rai.Movie..5024.it | Rai Movie  5024 | 23 programmi
+NO  Rai.News.24..508.it | Rai News 24  508 | 114 programmi
+NO  Rai.Premium..5025.it | Rai Premium  5025 | 29 programmi
 NO  Rai.Storia..5054.it | Rai Storia  5054 | 53 programmi
-NO  Rai.Yoyo..5043.it | Rai Yoyo  5043 | 256 programmi
-SI  Rai1.it | Rai1 | 45 programmi
-SI  Rai2.it | Rai2 | 55 programmi
-SI  Rai3.it | Rai3 | 61 programmi
-SI  Rai4.it | Rai4 | 40 programmi
-SI  Rai5.it | Rai5 | 46 programmi
-SI  RaiGulp.it | RaiGulp | 145 programmi
-SI  RaiMovie.it | RaiMovie | 20 programmi
-SI  RaiNews24.it | RaiNews24 | 109 programmi
-SI  RaiPremium.it | RaiPremium | 35 programmi
-NO  RaiRadio2.it | RaiRadio2 | 31 programmi
-SI  RaiSport.it | RaiSport | 34 programmi
-SI  RaiStoria.it | RaiStoria | 57 programmi
-SI  RaiYoyo.it | RaiYoyo | 268 programmi
-SI  Real.Time.it | Real Time | 40 programmi
-SI  Rete.4.it | Rete 4 | 36 programmi
-SI  San.Marino.RTV.it | San Marino RTV | 46 programmi
+NO  Rai.Yoyo..5043.it | Rai Yoyo  5043 | 222 programmi
+SI  Rai1.it | Rai1 | 48 programmi
+SI  Rai2.it | Rai2 | 50 programmi
+SI  Rai3.it | Rai3 | 54 programmi
+SI  Rai4.it | Rai4 | 41 programmi
+SI  Rai5.it | Rai5 | 44 programmi
+SI  RaiGulp.it | RaiGulp | 142 programmi
+SI  RaiMovie.it | RaiMovie | 22 programmi
+SI  RaiNews24.it | RaiNews24 | 111 programmi
+SI  RaiPremium.it | RaiPremium | 33 programmi
+NO  RaiRadio2.it | RaiRadio2 | 33 programmi
+SI  RaiSport.it | RaiSport | 27 programmi
+SI  RaiStoria.it | RaiStoria | 58 programmi
+SI  RaiYoyo.it | RaiYoyo | 252 programmi
+SI  Real.Time.it | Real Time | 37 programmi
+SI  Rete.4.it | Rete 4 | 37 programmi
+SI  San.Marino.RTV.it | San Marino RTV | 43 programmi
 NO  Sky.Adventure.it | Sky Adventure | 46 programmi
-NO  Sky.Arte.it | Sky Arte | 40 programmi
+NO  Sky.Arte.it | Sky Arte | 39 programmi
 NO  Sky.Atlantic.it | Sky Atlantic | 43 programmi
-SI  Sky.Cinema.Action.it | Sky Cinema Action | 18 programmi
+SI  Sky.Cinema.Action.it | Sky Cinema Action | 19 programmi
 SI  Sky.Cinema.Collection.it | Sky Cinema Collection | 23 programmi
-NO  Sky.Cinema.Comedy.it | Sky Cinema Comedy | 27 programmi
+NO  Sky.Cinema.Comedy.it | Sky Cinema Comedy | 25 programmi
 NO  Sky.Cinema.Drama.it | Sky Cinema Drama | 19 programmi
-SI  Sky.Cinema.Due.it | Sky Cinema Due | 19 programmi
+SI  Sky.Cinema.Due.it | Sky Cinema Due | 18 programmi
 SI  Sky.Cinema.Family.it | Sky Cinema Family | 23 programmi
-NO  Sky.Cinema.Romance.it | Sky Cinema Romance | 22 programmi
-SI  Sky.Cinema.Suspense.it | Sky Cinema Suspense | 21 programmi
-NO  Sky.Cinema.Uno.+24.it | Sky Cinema Uno +24 | 20 programmi
-SI  Sky.Cinema.Uno.it | Sky Cinema Uno | 19 programmi
-NO  Sky.Collection.it | Sky Collection | 94 programmi
-NO  Sky.Crime.it | Sky Crime | 49 programmi
-NO  Sky.Documentaries.+1.it | Sky Documentaries +1 | 36 programmi
+NO  Sky.Cinema.Romance.it | Sky Cinema Romance | 21 programmi
+SI  Sky.Cinema.Suspense.it | Sky Cinema Suspense | 20 programmi
+NO  Sky.Cinema.Uno.+24.it | Sky Cinema Uno +24 | 18 programmi
+SI  Sky.Cinema.Uno.it | Sky Cinema Uno | 18 programmi
+NO  Sky.Collection.it | Sky Collection | 98 programmi
+NO  Sky.Crime.it | Sky Crime | 48 programmi
+NO  Sky.Documentaries.+1.it | Sky Documentaries +1 | 35 programmi
 NO  Sky.Documentaries.it | Sky Documentaries | 36 programmi
-NO  Sky.Investigation.it | Sky Investigation | 42 programmi
-NO  Sky.Nature.it | Sky Nature | 45 programmi
-NO  Sky.News.it | Sky News | 68 programmi
-NO  Sky.Serie.it | Sky Serie | 47 programmi
-NO  Sky.Sport..251.it | Sky Sport  251 | 5 programmi
-NO  Sky.Sport..252.it | Sky Sport  252 | 4 programmi
-NO  Sky.Sport..253.it | Sky Sport  253 | 3 programmi
+NO  Sky.Investigation.it | Sky Investigation | 43 programmi
+NO  Sky.Nature.it | Sky Nature | 47 programmi
+NO  Sky.News.it | Sky News | 69 programmi
+NO  Sky.Serie.it | Sky Serie | 45 programmi
+NO  Sky.Sport..251.it | Sky Sport  251 | 6 programmi
+NO  Sky.Sport..252.it | Sky Sport  252 | 5 programmi
+NO  Sky.Sport..253.it | Sky Sport  253 | 4 programmi
 NO  Sky.Sport..254.it | Sky Sport  254 | 3 programmi
 NO  Sky.Sport..255.it | Sky Sport  255 | 3 programmi
 NO  Sky.Sport..256.it | Sky Sport  256 | 3 programmi
-NO  Sky.Sport..257.it | Sky Sport  257 | 1 programmi
-NO  Sky.Sport..258.it | Sky Sport  258 | 1 programmi
+NO  Sky.Sport..257.it | Sky Sport  257 | 2 programmi
 NO  Sky.Sport.24.it | Sky Sport 24 | 24 programmi
-NO  Sky.Sport.4K.it | Sky Sport 4K | 27 programmi
-NO  Sky.Sport.Arena.it | Sky Sport Arena | 38 programmi
-NO  Sky.Sport.Calcio.it | Sky Sport Calcio | 43 programmi
-SI  Sky.Sport.F1.it | Sky Sport F1 | 64 programmi
-NO  Sky.Sport.Golf.it | Sky Sport Golf | 22 programmi
-NO  Sky.Sport.Legend.it | Sky Sport Legend | 30 programmi
-NO  Sky.Sport.Max.it | Sky Sport Max | 38 programmi
-NO  Sky.Sport.Mix.it | Sky Sport Mix | 33 programmi
-NO  Sky.Sport.MotoGP.it | Sky Sport MotoGP | 57 programmi
-NO  Sky.Sport.NBA.it | Sky Sport NBA | 34 programmi
-NO  Sky.Sport.Tennis.it | Sky Sport Tennis | 14 programmi
-NO  Sky.Sport.Uno.it | Sky Sport Uno | 42 programmi
+NO  Sky.Sport.4K.it | Sky Sport 4K | 26 programmi
+NO  Sky.Sport.Arena.it | Sky Sport Arena | 41 programmi
+NO  Sky.Sport.Calcio.it | Sky Sport Calcio | 39 programmi
+SI  Sky.Sport.F1.it | Sky Sport F1 | 65 programmi
+NO  Sky.Sport.Golf.it | Sky Sport Golf | 18 programmi
+NO  Sky.Sport.Legend.it | Sky Sport Legend | 31 programmi
+NO  Sky.Sport.Max.it | Sky Sport Max | 44 programmi
+NO  Sky.Sport.Mix.it | Sky Sport Mix | 38 programmi
+NO  Sky.Sport.MotoGP.it | Sky Sport MotoGP | 59 programmi
+NO  Sky.Sport.NBA.it | Sky Sport NBA | 33 programmi
+NO  Sky.Sport.Tennis.it | Sky Sport Tennis | 18 programmi
+NO  Sky.Sport.Uno.it | Sky Sport Uno | 44 programmi
 SI  Sky.TG24.it | Sky TG24 | 94 programmi
-NO  Sky.Uno.+..it | Sky Uno + | 35 programmi
-NO  Sky.Uno.+.it | Sky Uno + | 33 programmi
-NO  Sky.Uno.it | Sky Uno | 33 programmi
-NO  Solocalcio.it.it | Solocalcio | 25 programmi
-SI  Sportitalia.HD.it | Sportitalia HD | 34 programmi
-SI  Super!.it | Super! | 85 programmi
-SI  SuperTennis.HD.it | SuperTennis HD | 17 programmi
-SI  TGCom.it | TGCom | 70 programmi
-SI  TOPcrime.HD..168.it | TOPcrime HD  168 | 46 programmi
+NO  Sky.Uno.+..it | Sky Uno + | 37 programmi
+NO  Sky.Uno.+.it | Sky Uno + | 31 programmi
+NO  Sky.Uno.it | Sky Uno | 30 programmi
+NO  Sky.Voices.it | Sky Voices | 45 programmi
+NO  Solocalcio.it.it | Solocalcio | 18 programmi
+SI  Sportitalia.HD.it | Sportitalia HD | 43 programmi
+SI  Super!.it | Super! | 83 programmi
+SI  SuperTennis.HD.it | SuperTennis HD | 7 programmi
+SI  TGCom.it | TGCom | 57 programmi
+SI  TOPcrime.HD..168.it | TOPcrime HD  168 | 43 programmi
 SI  TRM.h24.it | TRM h24 | 94 programmi
-SI  TV8.HD.it | TV8 HD | 34 programmi
-SI  Top.Crime.it | Top Crime | 45 programmi
-SI  VALUE.24.TV.it | VALUE 24 TV | 103 programmi
-NO  Virgin.Radio.it | Virgin Radio | 200 programmi
-SI  cielo.it | cielo | 39 programmi
+SI  TV8.HD.it | TV8 HD | 36 programmi
+SI  Top.Crime.it | Top Crime | 43 programmi
+SI  VALUE.24.TV.it | VALUE 24 TV | 109 programmi
+NO  Virgin.Radio.it | Virgin Radio | 164 programmi
+SI  cielo.it | cielo | 43 programmi
 
 == Canali delle PLAYLIST senza guida (per nome) ==
 111 Tv
