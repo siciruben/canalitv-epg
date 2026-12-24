@@ -1,342 +1,266 @@
-Guida: 145 canali con programmi nella finestra; scelti: 89
+Guida: 145 canali con programmi nella finestra; scelti: 77
 
 == Canali della GUIDA (con programmi) e se agganciati ==
-SI  20.it | 20 | 48 programmi
-SI  27.Twentyseven.it | 27 Twentyseven | 45 programmi
-NO  ACI.Sport.Tv.it | ACI Sport Tv | 39 programmi
-NO  Al.Jazeera.Intl..HD.it | Al Jazeera Intl. HD | 61 programmi
-NO  Bloomberg.it | Bloomberg | 45 programmi
-SI  Boing.it | Boing | 155 programmi
-NO  Boomerang.it | Boomerang | 216 programmi
-SI  CACCIA.e.Pesca.it | CACCIA e Pesca | 71 programmi
-NO  CNBC.HD.it | CNBC HD | 54 programmi
-NO  CNN.Intl..it | CNN Intl. | 54 programmi
+SI  20.it | 20 | 44 programmi
+NO  27.Twentyseven.it | 27 Twentyseven | 41 programmi
+NO  ACI.Sport.Tv.it | ACI Sport Tv | 37 programmi
+NO  Al.Jazeera.Intl..HD.it | Al Jazeera Intl. HD | 58 programmi
+NO  Bloomberg.it | Bloomberg | 52 programmi
+SI  Boing.it | Boing | 154 programmi
+NO  Boomerang.it | Boomerang | 209 programmi
+SI  CACCIA.e.Pesca.it | CACCIA e Pesca | 72 programmi
+NO  CNBC.HD.it | CNBC HD | 49 programmi
+NO  CNN.Intl..it | CNN Intl. | 53 programmi
 SI  Caccia.e.PESCA.it | Caccia e PESCA | 53 programmi
-SI  Canale.5.it | Canale 5 | 53 programmi
-SI  Cartoon.Network.it | Cartoon Network | 153 programmi
-SI  Cartoonito.it | Cartoonito | 190 programmi
-SI  Cine34.it | Cine34 | 27 programmi
-SI  Class.CNBC.it | Class CNBC | 83 programmi
-NO  Classica.HD.it | Classica HD | 32 programmi
-SI  Comedy.Central.it | Comedy Central | 68 programmi
-NO  DAZN.1.it.it | DAZN 1 | 19 programmi
-NO  DAZN.2.it.it | DAZN 2 | 8 programmi
-SI  DMAX.it | DMAX | 55 programmi
-NO  DeAJunior.it | DeAJunior | 240 programmi
-SI  DeAKids.it | DeAKids | 159 programmi
+SI  Canale.5.it | Canale 5 | 45 programmi
+SI  Cartoon.Network.it | Cartoon Network | 143 programmi
+SI  Cartoonito.it | Cartoonito | 192 programmi
+SI  Cine34.it | Cine34 | 26 programmi
+SI  Class.CNBC.it | Class CNBC | 73 programmi
+NO  Classica.HD.it | Classica HD | 33 programmi
+SI  Comedy.Central.it | Comedy Central | 59 programmi
+NO  DAZN.1.it.it | DAZN 1 | 21 programmi
+NO  DAZN.2.it.it | DAZN 2 | 7 programmi
+SI  DMAX.it | DMAX | 53 programmi
+NO  DeAJunior.it | DeAJunior | 219 programmi
+SI  DeAKids.it | DeAKids | 156 programmi
 SI  Deejay.TV.it | Deejay TV | 19 programmi
-SI  Discovery.Channel.it | Discovery Channel | 26 programmi
-SI  EQUtv.it | EQUtv | 10 programmi
-NO  Euronews.it | Euronews | 142 programmi
-NO  Eurosport.2.Italia.it | Eurosport 2 Italia | 32 programmi
-NO  Eurosport.Italia.it | Eurosport Italia | 37 programmi
-SI  Focus.it | Focus | 39 programmi
-SI  Food.Network.it | Food Network | 69 programmi
-NO  Fox.Business.it | Fox Business | 54 programmi
-NO  Fox.News.it | Fox News | 31 programmi
-NO  France.24.English.HD.it | France 24 English HD | 152 programmi
-NO  France.24.Francais.HD.it | France 24 Francais HD | 148 programmi
-SI  Gambero.Rosso.HD.it | Gambero Rosso HD | 77 programmi
+SI  Discovery.Channel.it | Discovery Channel | 28 programmi
+SI  EQUtv.it | EQUtv | 8 programmi
+NO  Euronews.it | Euronews | 143 programmi
+NO  Eurosport.2.Italia.it | Eurosport 2 Italia | 31 programmi
+NO  Eurosport.Italia.it | Eurosport Italia | 40 programmi
+NO  Focus.it | Focus | 40 programmi
+SI  Food.Network.it | Food Network | 64 programmi
+NO  Fox.Business.it | Fox Business | 55 programmi
+NO  Fox.News.it | Fox News | 29 programmi
+NO  France.24.English.HD.it | France 24 English HD | 151 programmi
+NO  France.24.Francais.HD.it | France 24 Francais HD | 145 programmi
+NO  Gambero.Rosso.HD.it | Gambero Rosso HD | 78 programmi
 SI  Giallo.TV.it | Giallo TV | 34 programmi
-SI  HGTV.it | HGTV | 50 programmi
-NO  History.it | History | 44 programmi
+SI  HGTV.it | HGTV | 49 programmi
+NO  History.it | History | 45 programmi
 SI  Horse.TV.HD.it | Horse TV HD | 52 programmi
-SI  Inter.TV.it | Inter TV | 24 programmi
-SI  Iris.it | Iris | 26 programmi
-SI  Italia.1.it | Italia 1 | 39 programmi
-SI  Italia.2.it | Italia 2 | 76 programmi
-SI  LA7.CINEMA.it | LA7 CINEMA | 26 programmi
-SI  LA7.HD.it | LA7 HD | 64 programmi
-SI  LA7D.it | LA7D | 26 programmi
-SI  La.5.it | La 5 | 40 programmi
-SI  MTV.HD.it | MTV HD | 61 programmi
-SI  Mediaset.Extra.it | Mediaset Extra | 38 programmi
-SI  Mediaset.Italia.-.America.it | Mediaset Italia - America | 48 programmi
-SI  Mediaset.Italia.-.Australia.e.Asia.it | Mediaset Italia - Australia e Asia | 46 programmi
-SI  Mediaset.Italia.-.Europa.e.Africa.it | Mediaset Italia - Europa e Africa | 55 programmi
+SI  Inter.TV.it | Inter TV | 35 programmi
+SI  Iris.it | Iris | 24 programmi
+SI  Italia.1.it | Italia 1 | 40 programmi
+SI  Italia.2.it | Italia 2 | 68 programmi
+SI  LA7.CINEMA.it | LA7 CINEMA | 25 programmi
+SI  LA7.HD.it | LA7 HD | 53 programmi
+SI  LA7D.it | LA7D | 25 programmi
+SI  La.5.it | La 5 | 35 programmi
+SI  MTV.HD.it | MTV HD | 57 programmi
+SI  Mediaset.Extra.it | Mediaset Extra | 28 programmi
+NO  Mediaset.Italia.-.America.it | Mediaset Italia - America | 54 programmi
+NO  Mediaset.Italia.-.Australia.e.Asia.it | Mediaset Italia - Australia e Asia | 48 programmi
+NO  Mediaset.Italia.-.Europa.e.Africa.it | Mediaset Italia - Europa e Africa | 52 programmi
 SI  Milan.TV.it | Milan TV | 18 programmi
-SI  Motor.Trend.it | Motor Trend | 38 programmi
-NO  NHK.World.TV.HD.it | NHK World TV HD | 137 programmi
+NO  Motor.Trend.it | Motor Trend | 35 programmi
+NO  NHK.World.TV.HD.it | NHK World TV HD | 138 programmi
 SI  Nick.Jr.it | Nick Jr | 102 programmi
-SI  Nickelodeon.it | Nickelodeon | 121 programmi
-SI  Nove.it | Nove | 32 programmi
-SI  R101tv.it | R101tv | 193 programmi
+SI  Nickelodeon.it | Nickelodeon | 123 programmi
+SI  Nove.it | Nove | 30 programmi
+SI  R101tv.it | R101tv | 282 programmi
 SI  RADIOFRECCIA.HD.it | RADIOFRECCIA HD | 13 programmi
-SI  RADIONORBA.TV.it | RADIONORBA TV | 42 programmi
-NO  RAI.Sport...227.it | RAI Sport   227 | 38 programmi
-NO  RMC.it | RMC | 8 programmi
-SI  RTL.102.5.HD.it | RTL 102.5 HD | 19 programmi
+SI  RADIONORBA.TV.it | RADIONORBA TV | 37 programmi
+NO  RAI.Sport...227.it | RAI Sport   227 | 36 programmi
+NO  RMC.it | RMC | 7 programmi
+NO  RTL.102.5.HD.it | RTL 102.5 HD | 18 programmi
 SI  Radio.Italia.TV.HD.it | Radio Italia TV HD | 15 programmi
-SI  Radio.Italia.Trend.Tv.HD.it | Radio Italia Trend Tv HD | 5 programmi
-NO  Rai.1.HD..101.it | Rai 1 HD  101 | 48 programmi
-NO  Rai.2.HD..102.it | Rai 2 HD  102 | 55 programmi
-NO  Rai.3.HD..103.it | Rai 3 HD  103 | 54 programmi
-NO  Rai.4..5021.it | Rai 4  5021 | 34 programmi
-NO  Rai.5..5023.it | Rai 5  5023 | 48 programmi
-NO  Rai.Gulp..5042.it | Rai Gulp  5042 | 133 programmi
-NO  Rai.Movie..5024.it | Rai Movie  5024 | 19 programmi
-NO  Rai.News.24..508.it | Rai News 24  508 | 118 programmi
-NO  Rai.Premium..5025.it | Rai Premium  5025 | 31 programmi
-NO  Rai.Storia..5054.it | Rai Storia  5054 | 58 programmi
-NO  Rai.Yoyo..5043.it | Rai Yoyo  5043 | 230 programmi
-SI  Rai1.it | Rai1 | 47 programmi
-SI  Rai2.it | Rai2 | 56 programmi
-SI  Rai3.it | Rai3 | 55 programmi
-SI  Rai4.it | Rai4 | 33 programmi
+SI  Radio.Italia.Trend.Tv.HD.it | Radio Italia Trend Tv HD | 4 programmi
+NO  Rai.1.HD..101.it | Rai 1 HD  101 | 43 programmi
+NO  Rai.2.HD..102.it | Rai 2 HD  102 | 52 programmi
+NO  Rai.3.HD..103.it | Rai 3 HD  103 | 57 programmi
+NO  Rai.4..5021.it | Rai 4  5021 | 29 programmi
+NO  Rai.5..5023.it | Rai 5  5023 | 51 programmi
+NO  Rai.Gulp..5042.it | Rai Gulp  5042 | 134 programmi
+NO  Rai.Movie..5024.it | Rai Movie  5024 | 22 programmi
+NO  Rai.News.24..508.it | Rai News 24  508 | 113 programmi
+NO  Rai.Premium..5025.it | Rai Premium  5025 | 27 programmi
+NO  Rai.Storia..5054.it | Rai Storia  5054 | 57 programmi
+NO  Rai.Yoyo..5043.it | Rai Yoyo  5043 | 219 programmi
+SI  Rai1.it | Rai1 | 41 programmi
+SI  Rai2.it | Rai2 | 54 programmi
+SI  Rai3.it | Rai3 | 57 programmi
+SI  Rai4.it | Rai4 | 27 programmi
 SI  Rai5.it | Rai5 | 49 programmi
 SI  RaiGulp.it | RaiGulp | 150 programmi
-SI  RaiMovie.it | RaiMovie | 20 programmi
-SI  RaiNews24.it | RaiNews24 | 119 programmi
-SI  RaiPremium.it | RaiPremium | 33 programmi
-NO  RaiRadio2.it | RaiRadio2 | 32 programmi
-SI  RaiSport.it | RaiSport | 37 programmi
-SI  RaiStoria.it | RaiStoria | 68 programmi
-SI  RaiYoyo.it | RaiYoyo | 263 programmi
-SI  Real.Time.it | Real Time | 42 programmi
-SI  Rete.4.it | Rete 4 | 37 programmi
-SI  San.Marino.RTV.it | San Marino RTV | 49 programmi
-NO  Sky.Adventure.it | Sky Adventure | 49 programmi
-SI  Sky.Arte.it | Sky Arte | 41 programmi
-NO  Sky.Atlantic.it | Sky Atlantic | 43 programmi
+SI  RaiMovie.it | RaiMovie | 22 programmi
+SI  RaiNews24.it | RaiNews24 | 112 programmi
+SI  RaiPremium.it | RaiPremium | 30 programmi
+NO  RaiRadio2.it | RaiRadio2 | 25 programmi
+SI  RaiSport.it | RaiSport | 34 programmi
+SI  RaiStoria.it | RaiStoria | 72 programmi
+SI  RaiYoyo.it | RaiYoyo | 254 programmi
+SI  Real.Time.it | Real Time | 40 programmi
+SI  Rete.4.it | Rete 4 | 32 programmi
+SI  San.Marino.RTV.it | San Marino RTV | 57 programmi
+NO  Sky.Adventure.it | Sky Adventure | 44 programmi
+SI  Sky.Arte.it | Sky Arte | 42 programmi
+NO  Sky.Atlantic.it | Sky Atlantic | 40 programmi
 SI  Sky.Cinema.Action.it | Sky Cinema Action | 19 programmi
-SI  Sky.Cinema.Collection.it | Sky Cinema Collection | 25 programmi
+SI  Sky.Cinema.Collection.it | Sky Cinema Collection | 24 programmi
 SI  Sky.Cinema.Comedy.it | Sky Cinema Comedy | 24 programmi
-SI  Sky.Cinema.Drama.it | Sky Cinema Drama | 22 programmi
+SI  Sky.Cinema.Drama.it | Sky Cinema Drama | 19 programmi
 SI  Sky.Cinema.Due.it | Sky Cinema Due | 19 programmi
-SI  Sky.Cinema.Family.it | Sky Cinema Family | 27 programmi
+SI  Sky.Cinema.Family.it | Sky Cinema Family | 24 programmi
 NO  Sky.Cinema.Romance.it | Sky Cinema Romance | 20 programmi
-SI  Sky.Cinema.Suspense.it | Sky Cinema Suspense | 19 programmi
+SI  Sky.Cinema.Suspense.it | Sky Cinema Suspense | 20 programmi
 NO  Sky.Cinema.Uno.+24.it | Sky Cinema Uno +24 | 20 programmi
 SI  Sky.Cinema.Uno.it | Sky Cinema Uno | 21 programmi
 NO  Sky.Collection.it | Sky Collection | 48 programmi
-SI  Sky.Crime.it | Sky Crime | 54 programmi
-NO  Sky.Documentaries.+1.it | Sky Documentaries +1 | 38 programmi
+SI  Sky.Crime.it | Sky Crime | 57 programmi
+NO  Sky.Documentaries.+1.it | Sky Documentaries +1 | 36 programmi
 SI  Sky.Documentaries.it | Sky Documentaries | 38 programmi
 SI  Sky.Investigation.it | Sky Investigation | 44 programmi
-NO  Sky.Nature.it | Sky Nature | 42 programmi
+NO  Sky.Nature.it | Sky Nature | 41 programmi
 NO  Sky.News.it | Sky News | 66 programmi
 SI  Sky.Serie.it | Sky Serie | 49 programmi
-NO  Sky.Sport.24.it | Sky Sport 24 | 32 programmi
-NO  Sky.Sport.4K.it | Sky Sport 4K | 24 programmi
-NO  Sky.Sport.Arena.it | Sky Sport Arena | 47 programmi
-NO  Sky.Sport.Calcio.it | Sky Sport Calcio | 40 programmi
+NO  Sky.Sport.24.it | Sky Sport 24 | 29 programmi
+NO  Sky.Sport.4K.it | Sky Sport 4K | 25 programmi
+NO  Sky.Sport.Arena.it | Sky Sport Arena | 56 programmi
+NO  Sky.Sport.Calcio.it | Sky Sport Calcio | 44 programmi
 NO  Sky.Sport.F1.it | Sky Sport F1 | 49 programmi
-NO  Sky.Sport.Golf.it | Sky Sport Golf | 21 programmi
-NO  Sky.Sport.Legend.it | Sky Sport Legend | 42 programmi
-SI  Sky.Sport.Max.it | Sky Sport Max | 45 programmi
-NO  Sky.Sport.Mix.it | Sky Sport Mix | 27 programmi
+NO  Sky.Sport.Golf.it | Sky Sport Golf | 20 programmi
+NO  Sky.Sport.Legend.it | Sky Sport Legend | 39 programmi
+SI  Sky.Sport.Max.it | Sky Sport Max | 46 programmi
+NO  Sky.Sport.Mix.it | Sky Sport Mix | 29 programmi
 SI  Sky.Sport.MotoGP.it | Sky Sport MotoGP | 55 programmi
-NO  Sky.Sport.NBA.it | Sky Sport NBA | 33 programmi
-SI  Sky.Sport.Tennis.it | Sky Sport Tennis | 22 programmi
-SI  Sky.Sport.Uno.it | Sky Sport Uno | 48 programmi
-SI  Sky.TG24.it | Sky TG24 | 96 programmi
-NO  Sky.Uno.+..it | Sky Uno + | 44 programmi
-NO  Sky.Uno.+.it | Sky Uno + | 45 programmi
-NO  Sky.Uno.it | Sky Uno | 44 programmi
-NO  Sky.Voices.it | Sky Voices | 45 programmi
-NO  Solocalcio.it.it | Solocalcio | 18 programmi
-SI  Sportitalia.HD.it | Sportitalia HD | 64 programmi
-SI  Super!.it | Super! | 88 programmi
-SI  SuperTennis.HD.it | SuperTennis HD | 8 programmi
-SI  TGCom.it | TGCom | 50 programmi
-SI  TOPcrime.HD..168.it | TOPcrime HD  168 | 46 programmi
-SI  TRM.h24.it | TRM h24 | 92 programmi
-SI  TV8.HD.it | TV8 HD | 46 programmi
-SI  Top.Crime.it | Top Crime | 46 programmi
-SI  VALUE.24.TV.it | VALUE 24 TV | 99 programmi
-NO  Virgin.Radio.it | Virgin Radio | 172 programmi
-SI  cielo.it | cielo | 51 programmi
+NO  Sky.Sport.NBA.it | Sky Sport NBA | 30 programmi
+SI  Sky.Sport.Tennis.it | Sky Sport Tennis | 23 programmi
+SI  Sky.Sport.Uno.it | Sky Sport Uno | 43 programmi
+NO  Sky.TG24.it | Sky TG24 | 94 programmi
+NO  Sky.Uno.+..it | Sky Uno + | 41 programmi
+NO  Sky.Uno.+.it | Sky Uno + | 41 programmi
+NO  Sky.Uno.it | Sky Uno | 41 programmi
+NO  Sky.Voices.it | Sky Voices | 44 programmi
+NO  Solocalcio.it.it | Solocalcio | 24 programmi
+SI  Sportitalia.HD.it | Sportitalia HD | 61 programmi
+SI  Super!.it | Super! | 86 programmi
+SI  SuperTennis.HD.it | SuperTennis HD | 7 programmi
+NO  TGCom.it | TGCom | 50 programmi
+SI  TOPcrime.HD..168.it | TOPcrime HD  168 | 45 programmi
+NO  TRM.h24.it | TRM h24 | 94 programmi
+SI  TV8.HD.it | TV8 HD | 39 programmi
+SI  Top.Crime.it | Top Crime | 45 programmi
+SI  VALUE.24.TV.it | VALUE 24 TV | 109 programmi
+NO  Virgin.Radio.it | Virgin Radio | 227 programmi
+NO  cielo.it | cielo | 44 programmi
 
 == Canali delle PLAYLIST senza guida (per nome) ==
-111 Tv
-12 Tv Parma
+111 TV (720p)
+12 TV Parma (540p) [Not 24/7]
 16 Anni e Incinta
-20 Mediaset Ⓖ
-4 You Tv
 50 Canale (720p)
 51 Radio TV (480p) [Geo-blocked]
 7 Gold (1080p)
 7 RadioVisione (720p)
 70-80 TV (1080p)
 A2i TV (1080p)
-AB Channel
 ACI Sport TV SD (1080p)
-AM Terni Television
-Abc Tv
 Adnkronos (720p)
-Alma TV
-Alpauno
-Alto Adige Tv
+Alma TV (576p)
+AltoAdige TV (720p)
 Andromeda Italy (720p)
-Antenna 2 Bergamo
 Antenna 2 TV (720p)
-Antenna 3 Massa
-Antenna 3 Veneto Nord Est
-Antenna Sicilia
-Antenna Sud
-Antenna Sud Extra
+Antenna Sicilia (720p)
+Antenna Sud (720p)
+Antenna Sud Extra (720p)
 Antenna Tre (480p) [Geo-blocked]
-Aristanis SuperTv
-Arte Network Orler
-Aurora Arte
+Aurora Arte (480p)
 Azzurra TV (576p)
-Azzurra Tv Vco
-BOM Channel
 BTL TV (Netherlands) (1080p)
-Basilicata 1 Tv
-BeJoy.Kids
-Bella e Monella TV
-Bergamo Tv
+BeJoy.kids (1080p)
+Bergamo TV (1080p)
 Bike Channel HD (1080p)
 Boing Plus
-ByoBlu
+Bom Channel (720p)
 CG Entertainment (720p)
-Cafe Tv 24
-Calabria Uno Tv
-Calabria tv
-Camera dei Deputati Ⓢ
-Canale 10
-Canale 2
+CafeTV24 (720p)
+Calabria TV (1080p)
+Camera dei Deputati (240p)
 Canale 2 Altamura (576p) [Not 24/7]
-Canale 21
-Canale 21 Extra
-Canale 7
-Canale 74 Sicilia
+Canale 7 (480p)
 Canale 8 (480p)
-Canale 8 Campania
 Canale Dieci (540p) [Not 24/7]
-Canale Italia
-Carina Tv
-Casa Italia 53
-Casa Sanremo Tv
-Castrovillari Tv
+Canale Italia (720p)
+Casa Italia 53 (720p)
 Cin Cin
-Cittaceleste Tv
 Class TV Moda (1080p)
-Company Tv
-Cremona 1
-Cusano Italia Tv
-Cusano News 7
+Company TV (720p)
+Cusano Italia TV (720p)
+DI.TV 80 (720p)
 DellaTV (720p)
-Delta Tv
-Deluxe 139
-Di.Tv 80
-Di.Tv 92
-Digital Tv7 Benevento
+Deluxe 139 (480p)
 Discovery Turbo (Italy) (1080p)
-Donna Shopping Tv
-Donna TV Ⓢ
-E'live Brescia Tv
-Easy Tv Canale 190
+Donna TV (480p)
 Elive TV Brescia (720p) [Not 24/7]
-Enjoy Television
-Entella Tv
-Equos Tv
-Espansione Tv
-Esperia Tv
-Etna Espresso Channel
-Euro Tv
-Euronews Italian Ⓨ
+Entella TV (720p) [Not 24/7]
+Espansione TV (576p)
+Esperia TV (480p)
+Etna Espresso Channel (720p)
+Euro TV (Italy) (720p) [Not 24/7]
 Eurosport 1 Italy (720p)
 Eurosport 2 Italy (540p)
-Extra Tv
 FIFA+ Italy (720p)
 FM ITALIA (1080p)
-FM Tv Marche
 FailArmy Italy (720p)
-Fano Tv
-Fascino Tv
+Fano TV (1080p)
 GO-TV Canale 163 (720p)
-GO-TV Channel
-GRP Televisione
 GRP VERATV (576p)
-GS Channel
 Gambero Rosso Channel (1080p)
-GarganoTv
 Geordie Shore (Germany)
-Giornale Radio Tv
-Giovanni Paolo Tv
-Globo Tv
-Globus Television
+Giornale Radio TV (720p)
+Giovanni Paolo TV (1080p)
+Gold TV (576p)
 Gold TV Sat (576p)
-Gold Tv
-HGTV – Home & Garden Tv
 Icaro TV (720p) [Not 24/7]
-Icaro Tv Rimini
-Idea Plus
 Il Banco dei Pugni
 Il Testimone
-Italia 2 Tv
-Italia 7
-Italia 8 Prestige
-Italia Channel
+Italia 7 (576p)
+Italia2TV (480p) [Geo-blocked]
 Italian Fishing TV (1080p)
 Italiana (1080p)
-Iunior Tv
+Iunior TV (1080p)
 Juwelo (Italy) (480p)
 K2 (Italy) (1080p)
 Kiss Kiss Napoli TV (720p)
 Kiss Kiss TV (1080p)
-L'Altro Corriere Tv
+L'altro Corriere TV (720p)
 La C TV (720p)
-La Nuova Tv
-La Tenda Tv
-La tr3 Marsala
-LaC News 24
-LaC Tv Calabria
-Lab Tv
+La Nuova TV (1080p)
+La TR3 Marsala (720p)
+LaC News 24 (720p)
 Lazio Style Channel HD (720p)
-Lazio Tv
-Le Cronache Lucane Tv
+Lazio TV (576p)
 Le Cronache TV (720p)
 Le sorelle McLeod
-Lira Tv
-Lombardia Tv
+Lira TV (1080p)
+Lombardia TV (720p)
 Love The Planet IT (1080p) [Geo-blocked]
-Love in Venice
-Lucania Tv
-MAN-GA
 MGG TV
-Made in BO
 MadeinBO TV (1080p)
-Maria Vision
 Maria Vision Italia (1080p)
-Matrix Tv
 Mediaset Italia (1080p)
-Mediterranea Tv
 MediterraniaTV (1080p)
-Medjugorje Italia Tv
-Medjugorje Tv Puglia
-Minformo Tv
-Motori Tv
+Medjugorje Italia TV (480p)
+Minformo TV (720p)
 Mr Bean Animated IT (1080p)
-NTI Canale 271
 NTN (Italy) (720p)
 Nautical Channel (720p)
-News24 City
-Nuova TV Nazionale
-Nuova Tv 1
-Nuova Tv 2
-Nuvola Tv
-Odeon 24
-Ofanto Tv
-Onda Novara Tv
+Odeon 24 (576p)
+Onda Novara TV (720p) [Not 24/7]
 Onda TV (Italy) (568p)
-Onda Tv Sicilia
-Onda Web Radio
-Ora Tv
-Orler Tv
-Otto Channel
+Orler TV (420p) [Not 24/7]
+Otto Channel (480p)
 Paci Contemporary Channel (720p)
-Padre Pio Tv
-Paradise Tv
-Parole di Vita
-Partenope Tv
+Padre Pio TV (1080p)
+Paradise TV [Geo-blocked]
+Parole di Vita (1080p)
 Passione Lotto (300p)
+Peer TV Alto Adige (1280p)
 Peer TV South Tyrol (1280p)
 Peer TV Sudtirol (1080p)
-Peer TV Südtirol
-Peer Tv Alto Adige
 Pesca e Caccia (720p)
 Pluto TV Alberto Sordi
 Pluto TV Christmas tutto l'anno
@@ -365,127 +289,60 @@ Pluto TV Teen IT (720p)
 Pluto TV Toto
 Pluto TV Viaggi
 Pluto TV Western IT
-Pop Tv
 PrimAntenna TV (720p)
+Prima Free (720p)
 Prima TV (Italy) (720p)
-Prima Tv Napoli
-Prima Tv Sicilia
-PrimaFREE
-Primantenna Torino
-Primocanale
-Promovideo Tv
-QVC
-Quarto Canale Flegreo
-RDE Tv
-RDS Social TV
-RTC Quarta Rete
-RTC Telecalabria
-RTI Calabria
-RTL 102.5 + Plus
+Primocanale (1080p) [Not 24/7]
+Promovideo TV (486p)
+QVC (Italy) (540p)
+Quarto Canale Flegreo (720p)
+RDS Social TV (720p)
+RTC Telecalabria (720p) [Not 24/7]
 RTL 102.5 Best (1080p)
 RTL 102.5 Bro&Sis (1080p)
 RTL 102.5 Caliente (1080p)
 RTL 102.5 Disco (1080p)
 RTL 102.5 Napule (1080p)
 RTL 102.5 TV (1080p)
-RTL 102.5 Traffic
-RTM Manduria
+RTL 102.5 Traffic (1080p)
 RTM TV (1080p)
-RTN Napoli
 RTP (Italy) (720p)
-RTR99 Tv
 RTTR Trento (720p)
 RTV38 (576p)
-Radio 105 TV Ⓖ
-Radio 3M InBlu
-Radio 51 Tv
-Radio Arancia TV
-Radio Bianconera TV
-Radio Birikina Tv
-Radio Bruno Tv
+Radio 51 TV (480p) [Geo-blocked]
+Radio Birikina TV (720p) [Not 24/7]
+Radio Bruno TV (720p)
 Radio Capital TiVu (720p)
-Radio Colonna Tv Ⓨ
-Radio Delta 1 TV
-Radio Digiesse TV
-Radio Ibiza
 Radio Ibiza TV (720p) [Not 24/7]
 Radio Iglesias (576p) [Geo-blocked]
 Radio Iglesias Sardegna (576p) [Geo-blocked]
-Radio Iglesias Visual Radio
-Radio Immagine Tv
-Radio Italia Cina Tv
-Radio Juke Box TV
-Radio KISS KISS TV
-Radio Kiss Kiss Italia TV
-Radio Kiss Kiss Napoli TV
-Radio Libertà
-Radio Monte Kronio Tv (R.M.K.)
-Radio Montecarlo TV Ⓖ
-Radio Napoli Emme
+Radio Monte Carlo TV
 Radio Number One (720p) [Not 24/7]
-Radio Number One TV
-Radio Padova TV
-Radio Piter Pan Tv
-Radio Punto Zero TV
-Radio Radio Tv
-Radio Radiosa Tv
-Radio Ritmo 80 TV
-Radio Roma
-Radio Roma Television
+Radio Piter Pan TV (720p) [Not 24/7]
+Radio Radio TV (720p)
 Radio Studio Delta TV (1080p) [Not 24/7]
-Radio Studio TV
 Radio TV Serie A
 Radio Taormina Sicilia (720p) [Not 24/7]
-Radio Taormina TV
-Radio Televisione Sarda
-Radio Tivù Azzurra
-Radio ZETA
-Radio m2o Tv
-Radio24-IlSole24OreTV
+Radio Zeta (1080p)
 Rai 3 BIS FJK (408p)
 Rai 3 Friuli Venezia Giulia (408p)
 Rai 3 Trentino-Alto Adige Bolzano (408p)
 Rai 3 Trentino-Alto Adige Trento (408p)
-Rai 4K Ⓖ
-Rai Italia Asia e Australia
-Rai Italia Europa e Africa
-Rai Italia Nord America
-Rai Italia Sud America
-Rai Radio 2 Visual Radio
-Rai Scuola
+Rai Scuola (576p) [Geo-blocked]
 Rai Sudtirol (1080p)
-Rai World Premium
-Ran Friul
-Reggio Tv
-Rei Tv
+ReggioTV (480p) [Not 24/7]
+Rei TV (1080p)
 Rete 55
-Rete 7 Tv
-Rete 8
-Rete 8 Sport
-Rete 8 Vga
-Rete Biella Tv
-Rete Mia
+Rete 8 (1080p)
+Rete Biella TV (720p) [Not 24/7]
 Rete Oro (720p) [Not 24/7]
-Rete Oro Tv
-Rete Sole
-Rete Tv Italia
-Rete Veneta
-Roma Tv 82
+Rete TV Italia (1080p)
+Retemia (720p) [Not 24/7]
+Reteveneta (480p)
 Romantica TV (1080p)
-Rossini Tv
-Rtp Tv
-Rttr
-Rtv 38 Toscana
-SL 48 Tv
-ST Europe Channel
+Rossini TV (720p)
 San Marino RTV Sport (720p)
-Sardegna 1
-Senato TV
-Sesta Rete
-Set Tv Cilento
-Sicilia 24 Tv
-Sicilia Tv
-Sienatv
+Senato TV (1080p)
 Sky Primafila 1 (1080p)
 Sky Primafila 10 (1080p)
 Sky Primafila 16 (1080p)
@@ -493,212 +350,94 @@ Sky Primafila 18 (1080p)
 Sky Primafila 2 (1080p)
 Sky Primafila 4 (1080p)
 Sky Primafila 5 (1080p)
-Sophia Tv
+Sophia TV (Italy) (720p)
 Sportitalia 24 (720p) [Geo-blocked]
 Sportitalia Motori (720p) [Geo-blocked]
-Sportitalia Plus
-Sportitalia SOLOCALCIO Ⓖ
+Sportitalia Solocalcio (1080p)
 Stereo 5 TV (720p)
-Stiletv
 Storie Criminali
-Studio 100
 Super J TV Teramo (720p)
-Super J Tv
-Super Six
+Super Six (720p)
+Super TV (Italy) (720p)
 Super TV Oristano (720p) [Not 24/7]
 Super! Pop
 Super! SpongeBob (720p)
 Super! iCarly
-Supertv
-T9
-TG Norba 24
-TGCOM 24
-TGS Telegiornale di Sicilia
-TLT Molise
+T9 (288p)
+TGCom24 (720p)
+TLT Molise (1080p)
 TR Sport (480p)
-TRC Santeramo
-TRG Media
-TRL Tele Radio Leo
-TRSP Tele Radio San Pietro
-TSD Tv Arezzo(Tele San Domenico)
-TSN Tele Sondrio News
-TV 2000
+TSN TeleSondrio News (480p) [Not 24/7]
 TV Campane 1 (720p)
+TV Prato (1080p)
+TV Qui Modena (480p)
 TV Sei (576p) [Not 24/7]
 TV Yes Italia (720p)
+TV2000 (720p)
 TV7 Benevento (288p) [Not 24/7]
 TV7 Triveneta (562p)
-TVL (TV Libera Pistoia)
+TVA Vicenza (720p)
+TVL (720p) [Not 24/7]
 TVRS (576p) [Not 24/7]
 Taurianova TV (720p)
-Tcf Tv
-Tci
-Teatro Tv
+Teatro TV (720p)
 Teenage Mutant Ninja Turtles (720p)
-Tele A
 Tele Abruzzo (384p)
-Tele Abruzzo Tv
-Tele Acras
-Tele Arena
-Tele Bari
-Tele Belluno
-Tele Boario
-Tele Bruzzano
-Tele Chiara
-Tele Club Italia
-Tele Cupole
-Tele Estense
-Tele Foggia
-Tele Friuli
-Tele Gela
-Tele Golfo RTG
-Tele Granducato
-Tele Ischia
-Tele Jonio
-Tele Lacco Ameno
-Tele Laser
-Tele Liberta' HD
-Tele Liguria Sud
-Tele Mantova
-Tele Mia
-Tele Mia Extra
-Tele Mistretta
-Tele Molise
-Tele Nord Genova
-Tele Nostra
-Tele Occidente
-Tele Oltre
-Tele One
+Tele Chiara (720p)
+Tele Liguria Sud (576p)
 Tele One 16 (1080p)
-Tele Pace Trento
-Tele Pavia
-Tele Pegaso
 Tele Pegaso Catania (404p) [Not 24/7]
-Tele Piadena
-Tele Pordenone
 Tele Quattro (720p)
-Tele Quattro Trieste
-Tele Radio Ercolano
-Tele Radio Orte
-Tele Radio Pace 1
-Tele Radio Pace 2
-Tele Radio Pace 3
-Tele Radio Pace 4
-Tele Radio Sciacca
-Tele Ritmo
-Tele Sirio
-Tele Spazio Messina
-Tele Stabia / Gigli TV
-Tele Sud Puglia
-Tele Tricolore
-Tele Tutto
-Tele Tutto 2
-Tele Tutto 24
-Tele Venezia
-Tele Video Agrigento (T.V.A.)
-Tele8 Tv
-TeleAmbiente
-TeleCostaSmeralda
-TeleMajg
-TeleRadioStereo Ⓣ
-TeleRegione
-TeleRegione Color
-TeleRegione Live
-TeleRent 7Gold
-TeleRomaDue
+Tele Radio Sciacca (240p) [Not 24/7]
+TeleArena (480p)
+TeleMajg (480p)
+TeleMia (576p)
+TeleMia Extra (576p)
+TeleMistretta (1080p)
+TeleRama (576p)
 TeleSanDomenico (1080p)
 TeleTusciaSabina 2000 (576p) [Not 24/7]
-Telecampione
-Telecittà Padova
-Telecity Lombardia
-Telecity Piemonte
-Telecity Valle D'Aosta
-Telecolor
+Teleacras (576p)
+Telecity Lombardia (1080p)
 Telecolor Lombardia (1080p) [Not 24/7]
-Telecolor Sicilia
-Telecolore Salerno
 Telecyan (720p)
+Telefoggia (480p) [Not 24/7]
+Telefriuli (1080p)
 Telegela 647 (720p)
-Telegenova
 Telegranda (720p) [Not 24/7]
-Teleiblea
-Teleitalia 41
-Telejato
-Teleleonessa
+Telejato (720p)
+Teleliberta (486p) [Not 24/7]
+Telemantova (1080p)
+Telemolise (1080p)
 Telemontecarlo (720p)
-Telenorba
 Telenord (Italy) (576p) [Not 24/7]
-Telenova
+Telenova (720p)
 Telepace 1 (1080p)
 Telepace 2 (1080p)
 Telepace 3 (1080p)
 Telepace 4 (1080p)
-Telerama
-Telereporter
-Teleroma 56 Ⓣ
-Teleromagna
-Teleromagna 24
+Telepace Trento (540p)
+Telepavia (720p)
+Teleromagna (480p)
 Telestense (720p)
-Telesud Trapani
-Telesveva
-Teleuniverso
+Telesud Trapani (720p) [Not 24/7]
+Teletricolore (480p) [Not 24/7]
 Televallo (576p)
-Televallo Trapani
 The Pet Collective Italy (720p)
-Top Calcio 24
-Travel TV
-Tremedia Tv
-Trentino Tv
-Turbo
-Tuscia Sabina 2000Tv
-Tv 12
-Tv Campi Flegrei
-Tv Luna Napoli
-Tv Prato
-Tv Qui Modena
-Tv Uno
-Tv Yes
-Tva Vicenza
-Tvm Palermo
-Tvr Xenon
-Tvrs Tv
+Trentino TV (720p) [Not 24/7]
 Twentyseven HD (1080p) [Geo-blocked]
-Umbria Tv
-Umbria+ TRT
-UniNettuno University TV Ⓖ
-Uno Tv
-Uno4 Tv
-VB33
-Vera Tv
-Video Calabria
-Video Mediterraneo
-Video Nola
-Video Regione Sicilia
+Umbria TV (576p) [Not 24/7]
+UniNettuno University TV (720p)
+Vera TV (1080p) [Not 24/7]
+Video Mediterraneo (1080p)
 Video Rola (1080p)
-Video Star Tv Sicilia
-Video Touring Tv
-Videolina
 Videolina Sardegna (404p) [Not 24/7]
-Videonovara
-Videotelecarnia
-Vintage Radio Tv
-Virgin Radio TV Ⓖ
 Visual Radio (576p) [Not 24/7]
-Vuemme Tv
-WLTV
 WaterBear (1080p)
-Webcom Tv
 Wedding TV
-Yvii Tv
-Zerouno Tv Music
-Zerouno Tv News
 Zona DAZN (1080p)
 eTv Marche (720p)
 eTv Rete 7 (720p)
-il61
 m2o TV (1080p)
 teleMonteneve (480p) [Not 24/7]
 tv9 Telemaremma (576p)
-è Tv Marche
-è Tv Rete7
-è Tv Umbria
