@@ -1,228 +1,228 @@
-Guida: 383 canali con programmi nella finestra; scelti: 66
+Guida: 383 canali con programmi nella finestra; scelti: 65
 
 == Canali della GUIDA (con programmi) e se agganciati ==
-NO  4seven.uk | 4seven | 28 programmi
-NO  5.USA.uk | 5 USA | 38 programmi
-NO  5ACTION.uk | 5ACTION | 47 programmi
-NO  5SELECT.uk | 5SELECT | 40 programmi
-NO  5STAR+1.uk | 5STAR+1 | 31 programmi
-NO  5STAR.uk | 5STAR | 32 programmi
-NO  5USA+1.uk | 5USA+1 | 36 programmi
+NO  4seven.uk | 4seven | 32 programmi
+NO  5.USA.uk | 5 USA | 37 programmi
+NO  5ACTION.uk | 5ACTION | 48 programmi
+NO  5SELECT.uk | 5SELECT | 43 programmi
+NO  5STAR+1.uk | 5STAR+1 | 36 programmi
+NO  5STAR.uk | 5STAR | 34 programmi
+NO  5USA+1.uk | 5USA+1 | 38 programmi
 SI  AAJ.TAK.uk | AAJ TAK | 77 programmi
-NO  ARY.Digital.uk | ARY Digital | 46 programmi
-NO  ATN.uk | ATN | 59 programmi
-NO  Aastha.uk | Aastha | 45 programmi
-NO  Ahlebait.TV.uk | Ahlebait TV | 45 programmi
-SI  Akaal.Channel.uk | Akaal Channel | 39 programmi
-NO  Al.Jazeera.HD.uk | Al Jazeera HD | 60 programmi
-SI  Animal.Planet.uk | Animal Planet | 47 programmi
-NO  Animal.Plnt+1.uk | Animal Plnt+1 | 48 programmi
-NO  Arirang.TV.HD.uk | Arirang TV HD | 83 programmi
+NO  ARY.Digital.uk | ARY Digital | 55 programmi
+NO  ATN.uk | ATN | 67 programmi
+NO  Aastha.uk | Aastha | 35 programmi
+NO  Ahlebait.TV.uk | Ahlebait TV | 47 programmi
+SI  Akaal.Channel.uk | Akaal Channel | 44 programmi
+NO  Al.Jazeera.HD.uk | Al Jazeera HD | 61 programmi
+SI  Animal.Planet.uk | Animal Planet | 45 programmi
+NO  Animal.Plnt+1.uk | Animal Plnt+1 | 46 programmi
+NO  Arirang.TV.HD.uk | Arirang TV HD | 84 programmi
 NO  Arise.News.uk | Arise News | 30 programmi
-NO  Ayozat.TV.uk | Ayozat TV | 35 programmi
+NO  Ayozat.TV.uk | Ayozat TV | 36 programmi
 NO  B4U.Movies.uk | B4U Movies | 14 programmi
-NO  B4U.Music.uk | B4U Music | 54 programmi
-NO  BBC.6.Music.uk | BBC 6 Music | 20 programmi
-SI  BBC.ALBA.HD.uk | BBC ALBA HD | 24 programmi
-NO  BBC.Asian.uk | BBC Asian | 36 programmi
-SI  BBC.Four.HD.uk | BBC Four HD | 22 programmi
-SI  BBC.NEWS.HD.uk | BBC NEWS HD | 75 programmi
-NO  BBC.One.CI.HD.uk | BBC One CI HD | 38 programmi
-NO  BBC.One.E.Mid.HD.uk | BBC One E Mid HD | 38 programmi
-SI  BBC.One.EastHD.uk | BBC One EastHD | 38 programmi
-NO  BBC.One.Lon.HD.uk | BBC One Lon HD | 38 programmi
-NO  BBC.One.N.West.HD.uk | BBC One N West HD | 38 programmi
-NO  BBC.One.NE.and.C.HD.uk | BBC One NE and C HD | 38 programmi
-NO  BBC.One.NI.HD.uk | BBC One NI HD | 39 programmi
-NO  BBC.One.S.East.HD.uk | BBC One S East HD | 38 programmi
-NO  BBC.One.S.West.HD.uk | BBC One S West HD | 38 programmi
-NO  BBC.One.ScotHD.uk | BBC One ScotHD | 40 programmi
-NO  BBC.One.Sth.HD.uk | BBC One Sth HD | 38 programmi
-NO  BBC.One.WM.HD.uk | BBC One WM HD | 38 programmi
-NO  BBC.One.Wal.HD.uk | BBC One Wal HD | 39 programmi
-SI  BBC.One.West.HD.uk | BBC One West HD | 38 programmi
-NO  BBC.One.Y.and.L.HD.uk | BBC One Y and L HD | 38 programmi
-NO  BBC.One.Yorks.HD.uk | BBC One Yorks HD | 38 programmi
-SI  BBC.Parliament.HD.uk | BBC Parliament HD | 7 programmi
+NO  B4U.Music.uk | B4U Music | 55 programmi
+NO  BBC.6.Music.uk | BBC 6 Music | 18 programmi
+SI  BBC.ALBA.HD.uk | BBC ALBA HD | 23 programmi
+NO  BBC.Asian.uk | BBC Asian | 32 programmi
+SI  BBC.Four.HD.uk | BBC Four HD | 17 programmi
+SI  BBC.NEWS.HD.uk | BBC NEWS HD | 77 programmi
+NO  BBC.One.CI.HD.uk | BBC One CI HD | 40 programmi
+NO  BBC.One.E.Mid.HD.uk | BBC One E Mid HD | 40 programmi
+SI  BBC.One.EastHD.uk | BBC One EastHD | 40 programmi
+NO  BBC.One.Lon.HD.uk | BBC One Lon HD | 40 programmi
+NO  BBC.One.N.West.HD.uk | BBC One N West HD | 40 programmi
+NO  BBC.One.NE.and.C.HD.uk | BBC One NE and C HD | 40 programmi
+NO  BBC.One.NI.HD.uk | BBC One NI HD | 41 programmi
+NO  BBC.One.S.East.HD.uk | BBC One S East HD | 40 programmi
+NO  BBC.One.S.West.HD.uk | BBC One S West HD | 40 programmi
+NO  BBC.One.ScotHD.uk | BBC One ScotHD | 42 programmi
+NO  BBC.One.Sth.HD.uk | BBC One Sth HD | 40 programmi
+NO  BBC.One.WM.HD.uk | BBC One WM HD | 40 programmi
+NO  BBC.One.Wal.HD.uk | BBC One Wal HD | 42 programmi
+SI  BBC.One.West.HD.uk | BBC One West HD | 40 programmi
+NO  BBC.One.Y.and.L.HD.uk | BBC One Y and L HD | 40 programmi
+NO  BBC.One.Yorks.HD.uk | BBC One Yorks HD | 40 programmi
+SI  BBC.Parliament.HD.uk | BBC Parliament HD | 8 programmi
 NO  BBC.R.Cymru.2.uk | BBC R Cymru 2 | 14 programmi
-NO  BBC.R.Cymru.uk | BBC R Cymru | 18 programmi
-NO  BBC.R.Foyle.uk | BBC R Foyle | 55 programmi
-NO  BBC.R.Scot..uk | BBC R Scot. | 15 programmi
-NO  BBC.R.Ulster.uk | BBC R Ulster | 31 programmi
-NO  BBC.R.Wales.uk | BBC R Wales | 20 programmi
-NO  BBC.R.n.Gael.uk | BBC R n Gael | 22 programmi
-NO  BBC.R1.uk | BBC R1 | 19 programmi
-NO  BBC.R1X.uk | BBC R1X | 26 programmi
-NO  BBC.R2.uk | BBC R2 | 20 programmi
+NO  BBC.R.Cymru.uk | BBC R Cymru | 22 programmi
+NO  BBC.R.Foyle.uk | BBC R Foyle | 61 programmi
+NO  BBC.R.Scot..uk | BBC R Scot. | 17 programmi
+NO  BBC.R.Ulster.uk | BBC R Ulster | 36 programmi
+NO  BBC.R.Wales.uk | BBC R Wales | 21 programmi
+NO  BBC.R.n.Gael.uk | BBC R n Gael | 26 programmi
+NO  BBC.R1.uk | BBC R1 | 15 programmi
+NO  BBC.R1X.uk | BBC R1X | 21 programmi
+NO  BBC.R2.uk | BBC R2 | 18 programmi
 NO  BBC.R3.uk | BBC R3 | 18 programmi
-NO  BBC.R4.Ex.uk | BBC R4 Ex | 83 programmi
-NO  BBC.R4.FM.uk | BBC R4 FM | 60 programmi
+NO  BBC.R4.Ex.uk | BBC R4 Ex | 85 programmi
+NO  BBC.R4.FM.uk | BBC R4 FM | 62 programmi
 NO  BBC.R5L.uk | BBC R5L | 22 programmi
-NO  BBC.R5SX.uk | BBC R5SX | 8 programmi
-NO  BBC.RB.1.HD.uk | BBC RB 1 HD | 7 programmi
+NO  BBC.R5SX.uk | BBC R5SX | 9 programmi
+NO  BBC.RB.1.HD.uk | BBC RB 1 HD | 8 programmi
 NO  BBC.RLondon.uk | BBC RLondon | 14 programmi
 NO  BBC.Radio.Bristol.104.6FM.uk | BBC Radio Bristol 104.6FM | 14 programmi
 NO  BBC.Radio.Bristol.94.9FM.uk | BBC Radio Bristol 94.9FM | 14 programmi
 NO  BBC.Radio.Bristol.DAB.uk | BBC Radio Bristol DAB | 14 programmi
 NO  BBC.Radio.Sussex.uk | BBC Radio Sussex | 14 programmi
-SI  BBC.Three.HD.uk | BBC Three HD | 36 programmi
-SI  BBC.Two.HD.uk | BBC Two HD | 34 programmi
-NO  BBC.Two.NI.HD.uk | BBC Two NI HD | 34 programmi
-NO  BBC.Two.Wal.HD.uk | BBC Two Wal HD | 34 programmi
-NO  BBC.WS.uk | BBC WS | 126 programmi
-SI  BBCScotlandHD.uk | BBCScotlandHD | 22 programmi
+SI  BBC.Three.HD.uk | BBC Three HD | 23 programmi
+SI  BBC.Two.HD.uk | BBC Two HD | 32 programmi
+NO  BBC.Two.NI.HD.uk | BBC Two NI HD | 32 programmi
+NO  BBC.Two.Wal.HD.uk | BBC Two Wal HD | 32 programmi
+NO  BBC.WS.uk | BBC WS | 121 programmi
+SI  BBCScotlandHD.uk | BBCScotlandHD | 19 programmi
 NO  BFBS.Radio.uk | BFBS Radio | 19 programmi
-SI  BLAZE.uk | BLAZE | 47 programmi
-SI  BabyTV.uk | BabyTV | 524 programmi
-NO  Best.Direct.uk | Best Direct | 10 programmi
-NO  Bloomberg.HD.uk | Bloomberg HD | 56 programmi
-NO  Boomerang+1.uk | Boomerang+1 | 43 programmi
-SI  Boomerang.HD.uk | Boomerang HD | 42 programmi
-SI  CBBC.HD.uk | CBBC HD | 65 programmi
-NO  CBS.Justice.uk | CBS Justice | 28 programmi
-SI  CBeebies.HD.uk | CBeebies HD | 107 programmi
-NO  CHSTV.uk | CHSTV | 57 programmi
-NO  CN+1.uk | CN+1 | 52 programmi
-NO  CNBC.HD.uk | CNBC HD | 69 programmi
-NO  CNN.HD.uk | CNN HD | 52 programmi
-NO  COLORS.HD.uk | COLORS HD | 48 programmi
-NO  Capital.XTRA.uk | Capital XTRA | 12 programmi
-NO  Capital.uk | Capital | 60 programmi
-NO  Cartoon.Net.HD.uk | Cartoon Net HD | 51 programmi
-NO  Cartoon.Netwrk.uk | Cartoon Netwrk | 51 programmi
-SI  Cartoonito.uk | Cartoonito | 49 programmi
-NO  Challenge.uk | Challenge | 46 programmi
-NO  Channel.4+1.uk | Channel 4+1 | 42 programmi
+SI  BLAZE.uk | BLAZE | 46 programmi
+SI  BabyTV.uk | BabyTV | 483 programmi
+NO  Best.Direct.uk | Best Direct | 14 programmi
+NO  Bloomberg.HD.uk | Bloomberg HD | 44 programmi
+NO  Boomerang+1.uk | Boomerang+1 | 42 programmi
+SI  Boomerang.HD.uk | Boomerang HD | 41 programmi
+SI  CBBC.HD.uk | CBBC HD | 97 programmi
+NO  CBS.Justice.uk | CBS Justice | 30 programmi
+SI  CBeebies.HD.uk | CBeebies HD | 150 programmi
+NO  CHSTV.uk | CHSTV | 68 programmi
+NO  CN+1.uk | CN+1 | 55 programmi
+NO  CNBC.HD.uk | CNBC HD | 72 programmi
+NO  CNN.HD.uk | CNN HD | 53 programmi
+NO  COLORS.HD.uk | COLORS HD | 54 programmi
+NO  Capital.XTRA.uk | Capital XTRA | 11 programmi
+NO  Capital.uk | Capital | 74 programmi
+NO  Cartoon.Net.HD.uk | Cartoon Net HD | 55 programmi
+NO  Cartoon.Netwrk.uk | Cartoon Netwrk | 55 programmi
+SI  Cartoonito.uk | Cartoonito | 50 programmi
+NO  Challenge.uk | Challenge | 43 programmi
+NO  Channel.4+1.uk | Channel 4+1 | 43 programmi
 SI  Channel.4.HD.uk | Channel 4 HD | 42 programmi
-NO  Channel.5+1.uk | Channel 5+1 | 76 programmi
-SI  Channel.5.HD.uk | Channel 5 HD | 76 programmi
-SI  Channels.24.uk | Channels 24 | 53 programmi
-NO  Classic.FM.uk | Classic FM | 15 programmi
-NO  Clubland.TV.uk | Clubland TV | 20 programmi
-NO  ColorsCineplex.uk | ColorsCineplex | 17 programmi
-NO  ColorsGujarati.uk | ColorsGujarati | 66 programmi
-NO  ColorsRishtey.uk | ColorsRishtey | 69 programmi
-NO  ComedyCent+1.uk | ComedyCent+1 | 50 programmi
-NO  ComedyCentHD.uk | ComedyCentHD | 52 programmi
-SI  ComedyCentral.uk | ComedyCentral | 52 programmi
-NO  ComedyXtra.uk | ComedyXtra | 63 programmi
-NO  Crime+Inv+1.uk | Crime+Inv+1 | 4 programmi
-NO  Crime+Inv.HD.uk | Crime+Inv HD | 44 programmi
-NO  Cruise1st.tv.uk | Cruise1st.tv | 81 programmi
-NO  DAYSTAR.HD.uk | DAYSTAR HD | 73 programmi
-NO  DMAX+1.uk | DMAX+1 | 46 programmi
-SI  DMAX.uk | DMAX | 46 programmi
-SI  Deen.TV.uk | Deen TV | 45 programmi
-NO  Disc.History+1.uk | Disc.History+1 | 42 programmi
-NO  Disc.History.uk | Disc.History | 42 programmi
-NO  Disc.Sci+1.uk | Disc.Sci+1 | 48 programmi
+NO  Channel.5+1.uk | Channel 5+1 | 81 programmi
+SI  Channel.5.HD.uk | Channel 5 HD | 82 programmi
+SI  Channels.24.uk | Channels 24 | 58 programmi
+NO  Classic.FM.uk | Classic FM | 14 programmi
+NO  Clubland.TV.uk | Clubland TV | 23 programmi
+NO  ColorsCineplex.uk | ColorsCineplex | 16 programmi
+NO  ColorsGujarati.uk | ColorsGujarati | 64 programmi
+NO  ColorsRishtey.uk | ColorsRishtey | 71 programmi
+NO  ComedyCent+1.uk | ComedyCent+1 | 58 programmi
+NO  ComedyCentHD.uk | ComedyCentHD | 58 programmi
+SI  ComedyCentral.uk | ComedyCentral | 58 programmi
+NO  ComedyXtra.uk | ComedyXtra | 60 programmi
+NO  Crime+Inv+1.uk | Crime+Inv+1 | 5 programmi
+NO  Crime+Inv.HD.uk | Crime+Inv HD | 48 programmi
+NO  Cruise1st.tv.uk | Cruise1st.tv | 101 programmi
+NO  DAYSTAR.HD.uk | DAYSTAR HD | 71 programmi
+NO  DMAX+1.uk | DMAX+1 | 44 programmi
+SI  DMAX.uk | DMAX | 43 programmi
+SI  Deen.TV.uk | Deen TV | 54 programmi
+NO  Disc.History+1.uk | Disc.History+1 | 40 programmi
+NO  Disc.History.uk | Disc.History | 40 programmi
+NO  Disc.Sci+1.uk | Disc.Sci+1 | 47 programmi
 NO  Disc.Science.uk | Disc.Science | 47 programmi
 NO  Disc.Turbo+1.uk | Disc.Turbo+1 | 48 programmi
 NO  Disc.Turbo.uk | Disc.Turbo | 48 programmi
-NO  Discovery+1.uk | Discovery+1 | 42 programmi
+NO  Discovery+1.uk | Discovery+1 | 43 programmi
 NO  Discovery.HD.uk | Discovery HD | 42 programmi
-NO  Disney+CineHD.uk | Disney+CineHD | 22 programmi
-NO  Disney.Jr.HD.uk | Disney Jr HD | 131 programmi
-NO  E4+1.uk | E4+1 | 57 programmi
-NO  E4.Extra.uk | E4 Extra | 37 programmi
-NO  E4.HD.uk | E4 HD | 57 programmi
-NO  EWTN.Catholic.uk | EWTN Catholic | 55 programmi
-NO  EasterEpicsHD.uk | EasterEpicsHD | 21 programmi
-NO  Eman.Channel.uk | Eman Channel | 68 programmi
-NO  Euronews.uk | Euronews | 150 programmi
-SI  FRANCE.24.HD.uk | FRANCE 24 HD | 158 programmi
-SI  Faith.World.TV.uk | Faith World TV | 70 programmi
-NO  Film4+1.uk | Film4+1 | 18 programmi
+NO  Disney+CineHD.uk | Disney+CineHD | 23 programmi
+NO  Disney.Jr.HD.uk | Disney Jr HD | 133 programmi
+NO  E4+1.uk | E4+1 | 61 programmi
+NO  E4.Extra.uk | E4 Extra | 40 programmi
+NO  E4.HD.uk | E4 HD | 62 programmi
+NO  EWTN.Catholic.uk | EWTN Catholic | 56 programmi
+NO  EasterEpicsHD.uk | EasterEpicsHD | 22 programmi
+NO  Eman.Channel.uk | Eman Channel | 81 programmi
+NO  Euronews.uk | Euronews | 146 programmi
+SI  FRANCE.24.HD.uk | FRANCE 24 HD | 154 programmi
+SI  Faith.World.TV.uk | Faith World TV | 68 programmi
+NO  Film4+1.uk | Film4+1 | 19 programmi
 NO  Film4.HD.uk | Film4 HD | 18 programmi
-NO  Food.Network.uk | Food Network | 70 programmi
-NO  Food.Netwrk+1.uk | Food Netwrk+1 | 69 programmi
-NO  G!.romance+1.uk | G! romance+1 | 62 programmi
-SI  GB.News.HD.uk | GB News HD | 23 programmi
-NO  GEO.News.uk | GEO News | 78 programmi
-NO  GEO.TV.uk | GEO TV | 41 programmi
-NO  GOD.Channel.uk | GOD Channel | 70 programmi
+NO  Food.Network.uk | Food Network | 63 programmi
+NO  Food.Netwrk+1.uk | Food Netwrk+1 | 64 programmi
+NO  G!.romance+1.uk | G! romance+1 | 61 programmi
+SI  GB.News.HD.uk | GB News HD | 21 programmi
+NO  GEO.News.uk | GEO News | 80 programmi
+NO  GEO.TV.uk | GEO TV | 42 programmi
+NO  GOD.Channel.uk | GOD Channel | 73 programmi
 NO  GREAT!.action.uk | GREAT! action | 55 programmi
-NO  GREAT!.movies+1.uk | GREAT! movies+1 | 46 programmi
-SI  GREAT!.movies.uk | GREAT! movies | 46 programmi
+NO  GREAT!.movies+1.uk | GREAT! movies+1 | 47 programmi
+SI  GREAT!.movies.uk | GREAT! movies | 48 programmi
 SI  GREAT!.romance.uk | GREAT! romance | 63 programmi
-NO  GREAT!.tv+1.uk | GREAT! tv+1 | 55 programmi
-NO  GREAT!.tv.uk | GREAT! tv | 54 programmi
-NO  GREAT!action+1.uk | GREAT!action+1 | 55 programmi
+NO  GREAT!.tv+1.uk | GREAT! tv+1 | 50 programmi
+NO  GREAT!.tv.uk | GREAT! tv | 49 programmi
+NO  GREAT!action+1.uk | GREAT!action+1 | 54 programmi
 NO  Good.News.TV.uk | Good News TV | 40 programmi
-NO  Greatest.Hits.Radio.(West.Sussex).uk | Greatest Hits Radio (West Sussex) | 14 programmi
+NO  Greatest.Hits.Radio.(West.Sussex).uk | Greatest Hits Radio (West Sussex) | 13 programmi
 NO  Greatest.Hits.uk | Greatest Hits | 39 programmi
-NO  HUM.EUROPE.uk | HUM EUROPE | 50 programmi
-NO  HUM.Masala.uk | HUM Masala | 89 programmi
-NO  Heart.80s.uk | Heart 80s | 12 programmi
-NO  Heart.90s.uk | Heart 90s | 10 programmi
-NO  Heart.Dance.uk | Heart Dance | 14 programmi
+NO  HUM.EUROPE.uk | HUM EUROPE | 57 programmi
+NO  HUM.Masala.uk | HUM Masala | 96 programmi
+NO  Heart.80s.uk | Heart 80s | 13 programmi
+NO  Heart.90s.uk | Heart 90s | 11 programmi
+NO  Heart.Dance.uk | Heart Dance | 13 programmi
 NO  Heart.Sussex.uk | Heart Sussex | 12 programmi
 NO  Heart.uk | Heart | 13 programmi
-NO  High.Street.TV.1.uk | High Street TV 1 | 76 programmi
+NO  High.Street.TV.1.uk | High Street TV 1 | 75 programmi
 NO  High.Street.TV.2.uk | High Street TV 2 | 76 programmi
 NO  High.Street.TV.3.uk | High Street TV 3 | 76 programmi
 NO  High.Street.TV.4.uk | High Street TV 4 | 46 programmi
-NO  ID+1.uk | ID+1 | 44 programmi
-NO  ID.uk | ID | 44 programmi
-NO  IQRA.BANGLA.uk | IQRA BANGLA | 49 programmi
-NO  IQRA.TV.uk | IQRA TV | 53 programmi
+NO  ID+1.uk | ID+1 | 45 programmi
+NO  ID.uk | ID | 45 programmi
+NO  IQRA.BANGLA.uk | IQRA BANGLA | 58 programmi
+NO  IQRA.TV.uk | IQRA TV | 63 programmi
 NO  ITV.Quiz.uk | ITV Quiz | 38 programmi
-NO  ITV1+1.uk | ITV1+1 | 32 programmi
-SI  ITV1.HD.uk | ITV1 HD | 32 programmi
-NO  ITV2+1.uk | ITV2+1 | 54 programmi
+NO  ITV1+1.uk | ITV1+1 | 34 programmi
+SI  ITV1.HD.uk | ITV1 HD | 33 programmi
+NO  ITV2+1.uk | ITV2+1 | 52 programmi
 SI  ITV2.HD.uk | ITV2 HD | 53 programmi
-NO  ITV3+1.uk | ITV3+1 | 30 programmi
+NO  ITV3+1.uk | ITV3+1 | 31 programmi
 SI  ITV3.HD.uk | ITV3 HD | 31 programmi
-NO  ITV4+1.uk | ITV4+1 | 36 programmi
-SI  ITV4.HD.uk | ITV4 HD | 34 programmi
-NO  Islam.Ch.Urdu.uk | Islam Ch Urdu | 67 programmi
-SI  Islam.Channel.uk | Islam Channel | 58 programmi
-NO  Islam.TV.uk | Islam TV | 57 programmi
-SI  JewelleryMaker.uk | JewelleryMaker | 31 programmi
+NO  ITV4+1.uk | ITV4+1 | 32 programmi
+SI  ITV4.HD.uk | ITV4 HD | 32 programmi
+NO  Islam.Ch.Urdu.uk | Islam Ch Urdu | 80 programmi
+SI  Islam.Channel.uk | Islam Channel | 78 programmi
+NO  Islam.TV.uk | Islam TV | 64 programmi
+SI  JewelleryMaker.uk | JewelleryMaker | 35 programmi
 NO  KTV.uk | KTV | 41 programmi
-SI  Kanshi.TV.uk | Kanshi TV | 31 programmi
+SI  Kanshi.TV.uk | Kanshi TV | 30 programmi
 NO  LBC.News.uk | LBC News | 10 programmi
-NO  LBC.uk | LBC | 15 programmi
-NO  LFCTV.HD.uk | LFCTV HD | 47 programmi
-NO  Legend.Xtra+1.uk | Legend Xtra+1 | 28 programmi
-NO  Legend.Xtra.uk | Legend Xtra | 28 programmi
-NO  Legend.uk | Legend | 28 programmi
+NO  LBC.uk | LBC | 13 programmi
+NO  LFCTV.HD.uk | LFCTV HD | 52 programmi
+NO  Legend.Xtra+1.uk | Legend Xtra+1 | 31 programmi
+NO  Legend.Xtra.uk | Legend Xtra | 31 programmi
+NO  Legend.uk | Legend | 30 programmi
 NO  Live.360.uk | Live 360 | 55 programmi
-NO  LoveWorld.HD.uk | LoveWorld HD | 57 programmi
-NO  MATV.National.uk | MATV National | 44 programmi
-SI  MTV.HD.uk | MTV HD | 42 programmi
-SI  MUTV.HD.uk | MUTV HD | 61 programmi
-NO  Madani.Chnl.uk | Madani Chnl | 44 programmi
+NO  LoveWorld.HD.uk | LoveWorld HD | 56 programmi
+NO  MATV.National.uk | MATV National | 43 programmi
+SI  MTV.HD.uk | MTV HD | 41 programmi
+SI  MUTV.HD.uk | MUTV HD | 65 programmi
+NO  Madani.Chnl.uk | Madani Chnl | 46 programmi
 NO  More.Radio.Mid.Sussex.uk | More Radio Mid Sussex | 9 programmi
-NO  More4+1.uk | More4+1 | 40 programmi
-NO  More4.HD.uk | More4 HD | 39 programmi
+NO  More4+1.uk | More4+1 | 45 programmi
+NO  More4.HD.uk | More4 HD | 45 programmi
 NO  Movies24+.uk | Movies24+ | 26 programmi
 NO  Movies24.uk | Movies24 | 26 programmi
 NO  NDTV.24x7.uk | NDTV 24x7 | 77 programmi
-NO  NHK.World.HD.uk | NHK World HD | 157 programmi
-SI  NOW.70s.uk | NOW 70s | 22 programmi
-SI  NOW.80s.uk | NOW 80s | 30 programmi
-NO  NOW.90s.uk | NOW 90s | 21 programmi
-NO  NOW.90s00s.uk | NOW 90s00s | 15 programmi
-NO  NTV.uk | NTV | 69 programmi
+NO  NHK.World.HD.uk | NHK World HD | 153 programmi
+SI  NOW.70s.uk | NOW 70s | 21 programmi
+SI  NOW.80s.uk | NOW 80s | 28 programmi
+NO  NOW.90s.uk | NOW 90s | 23 programmi
+NO  NOW.90s00s.uk | NOW 90s00s | 17 programmi
+NO  NTV.uk | NTV | 76 programmi
 NO  Nat.Geo.HD.uk | Nat Geo HD | 39 programmi
-NO  Nat.Geo.Wild.uk | Nat Geo Wild | 35 programmi
-NO  NatGeoWild.HD.uk | NatGeoWild HD | 35 programmi
-NO  New.Vision.TV.uk | New Vision TV | 77 programmi
-NO  Nick.Jr+1.uk | Nick Jr+1 | 185 programmi
-SI  Nick.Jr..HD.uk | Nick Jr. HD | 188 programmi
-SI  Nick.Jr..Too.uk | Nick Jr. Too | 200 programmi
-NO  Nickelodeon+1.uk | Nickelodeon+1 | 83 programmi
-SI  NickelodeonHD.uk | NickelodeonHD | 83 programmi
-NO  Nicktoons.uk | Nicktoons | 83 programmi
-SI  Noor.TV.uk | Noor TV | 38 programmi
-SI  Now.Rock.uk | Now Rock | 37 programmi
-SI  PBS.America.uk | PBS America | 27 programmi
-NO  PCNE.Chinese.HD.uk | PCNE Chinese HD | 77 programmi
-NO  POLITICSPUNJAB.uk | POLITICSPUNJAB | 38 programmi
-NO  PTC.PUNJABI.uk | PTC PUNJABI | 38 programmi
+NO  Nat.Geo.Wild.uk | Nat Geo Wild | 34 programmi
+NO  NatGeoWild.HD.uk | NatGeoWild HD | 34 programmi
+NO  New.Vision.TV.uk | New Vision TV | 78 programmi
+NO  Nick.Jr+1.uk | Nick Jr+1 | 211 programmi
+NO  Nick.Jr..HD.uk | Nick Jr. HD | 208 programmi
+NO  Nick.Jr..Too.uk | Nick Jr. Too | 202 programmi
+NO  Nickelodeon+1.uk | Nickelodeon+1 | 82 programmi
+SI  NickelodeonHD.uk | NickelodeonHD | 81 programmi
+NO  Nicktoons.uk | Nicktoons | 79 programmi
+SI  Noor.TV.uk | Noor TV | 37 programmi
+SI  Now.Rock.uk | Now Rock | 39 programmi
+SI  PBS.America.uk | PBS America | 31 programmi
+NO  PCNE.Chinese.HD.uk | PCNE Chinese HD | 78 programmi
+NO  POLITICSPUNJAB.uk | POLITICSPUNJAB | 43 programmi
+NO  PTC.PUNJABI.uk | PTC PUNJABI | 43 programmi
 NO  Panjab.Radio.uk | Panjab Radio | 20 programmi
-NO  Pitaara..uk | Pitaara | 19 programmi
+NO  Pitaara..uk | Pitaara | 17 programmi
 NO  Premier.Sports.1.HD.uk | Premier Sports 1 HD | 29 programmi
 NO  Premier.Sports.2.HD.uk | Premier Sports 2 HD | 27 programmi
 NO  QUEST+1.uk | QUEST+1 | 46 programmi
@@ -231,158 +231,158 @@ SI  QVC.Beauty.uk | QVC Beauty | 39 programmi
 SI  QVC.Extra.uk | QVC Extra | 39 programmi
 SI  QVC.HD.uk | QVC HD | 36 programmi
 SI  QVC.Style.HD.uk | QVC Style HD | 39 programmi
-NO  Quest.Red+1.uk | Quest Red+1 | 49 programmi
-NO  Quest.Red.uk | Quest Red | 50 programmi
-NO  RTÉ.2FM.uk | RTÉ 2FM | 11 programmi
+NO  Quest.Red+1.uk | Quest Red+1 | 51 programmi
+NO  Quest.Red.uk | Quest Red | 51 programmi
+NO  RTÉ.2FM.uk | RTÉ 2FM | 12 programmi
 NO  RTÉ.Lyric.fm.uk | RTÉ Lyric fm | 12 programmi
-NO  RTÉ.R.na.G.uk | RTÉ R na G | 25 programmi
-NO  RTÉ.Radio.1.uk | RTÉ Radio 1 | 22 programmi
+NO  RTÉ.R.na.G.uk | RTÉ R na G | 33 programmi
+NO  RTÉ.Radio.1.uk | RTÉ Radio 1 | 28 programmi
 NO  Racing.TV.HD.uk | Racing TV HD | 21 programmi
-NO  Radio.X.uk | Radio X | 12 programmi
-NO  Really.uk | Really | 37 programmi
-NO  Rewind.TV.uk | Rewind TV | 54 programmi
-SI  S4C.HD.uk | S4C HD | 87 programmi
-NO  SONY.MAX.2.uk | SONY MAX 2 | 18 programmi
-NO  SONY.MAX.HD.uk | SONY MAX HD | 19 programmi
-NO  SONY.SAB.uk | SONY SAB | 70 programmi
-NO  SONY.TV.HD.uk | SONY TV HD | 39 programmi
-SI  STV.Central.+1.uk | STV Central +1 | 33 programmi
-SI  STV.Central.uk | STV Central | 33 programmi
-SI  STV.HD.uk | STV HD | 33 programmi
-SI  STV.North.+1.uk | STV North +1 | 33 programmi
-SI  STV.North.uk | STV North | 33 programmi
+NO  Radio.X.uk | Radio X | 11 programmi
+NO  Really.uk | Really | 38 programmi
+NO  Rewind.TV.uk | Rewind TV | 55 programmi
+SI  S4C.HD.uk | S4C HD | 108 programmi
+NO  SONY.MAX.2.uk | SONY MAX 2 | 16 programmi
+NO  SONY.MAX.HD.uk | SONY MAX HD | 18 programmi
+NO  SONY.SAB.uk | SONY SAB | 65 programmi
+NO  SONY.TV.HD.uk | SONY TV HD | 38 programmi
+SI  STV.Central.+1.uk | STV Central +1 | 35 programmi
+SI  STV.Central.uk | STV Central | 34 programmi
+SI  STV.HD.uk | STV HD | 34 programmi
+SI  STV.North.+1.uk | STV North +1 | 35 programmi
+SI  STV.North.uk | STV North | 34 programmi
 NO  Sangat.uk | Sangat | 44 programmi
-NO  Sanskar.uk | Sanskar | 61 programmi
-NO  Sikh.Channel.uk | Sikh Channel | 35 programmi
-NO  Sky.Action.HD.uk | Sky Action HD | 19 programmi
-NO  Sky.Action.uk | Sky Action | 19 programmi
+NO  Sanskar.uk | Sanskar | 50 programmi
+NO  Sikh.Channel.uk | Sikh Channel | 36 programmi
+NO  Sky.Action.HD.uk | Sky Action HD | 20 programmi
+NO  Sky.Action.uk | Sky Action | 20 programmi
 NO  Sky.Adventure.uk | Sky Adventure | 23 programmi
-NO  Sky.Arts.HD.uk | Sky Arts HD | 32 programmi
-NO  Sky.Atlantic.HD.uk | Sky Atlantic HD | 34 programmi
+NO  Sky.Arts.HD.uk | Sky Arts HD | 34 programmi
+NO  Sky.Atlantic.HD.uk | Sky Atlantic HD | 36 programmi
 NO  Sky.Cinema.Comedy.uk | Sky Cinema Comedy | 22 programmi
 NO  Sky.Cinema.Hits.HD.uk | Sky Cinema Hits HD | 26 programmi
-NO  Sky.Cinema.Select.uk | Sky Cinema Select | 21 programmi
-NO  Sky.Comedy.HD.uk | Sky Comedy HD | 57 programmi
+NO  Sky.Cinema.Select.uk | Sky Cinema Select | 22 programmi
+NO  Sky.Comedy.HD.uk | Sky Comedy HD | 65 programmi
 NO  Sky.Crime.HD.uk | Sky Crime HD | 41 programmi
-NO  Sky.Documentaries.HD.uk | Sky Documentaries HD | 26 programmi
-NO  Sky.Drama.HD.uk | Sky Drama HD | 27 programmi
+NO  Sky.Documentaries.HD.uk | Sky Documentaries HD | 25 programmi
+NO  Sky.Drama.HD.uk | Sky Drama HD | 26 programmi
 NO  Sky.Family.HD.uk | Sky Family HD | 23 programmi
-NO  Sky.Greats.HD.uk | Sky Greats HD | 19 programmi
-NO  Sky.Greats.uk | Sky Greats | 19 programmi
-NO  Sky.History2.uk | Sky History2 | 43 programmi
-NO  Sky.HistoryHD.uk | Sky HistoryHD | 46 programmi
-NO  Sky.Kids.HD.uk | Sky Kids HD | 300 programmi
-NO  Sky.Mix.HD.uk | Sky Mix HD | 53 programmi
-NO  Sky.Nature.HD.uk | Sky Nature HD | 46 programmi
-SI  Sky.News.HD.uk | Sky News HD | 63 programmi
-NO  Sky.One.HD.uk | Sky One HD | 39 programmi
+NO  Sky.Greats.HD.uk | Sky Greats HD | 20 programmi
+NO  Sky.Greats.uk | Sky Greats | 20 programmi
+NO  Sky.History2.uk | Sky History2 | 45 programmi
+NO  Sky.HistoryHD.uk | Sky HistoryHD | 48 programmi
+NO  Sky.Kids.HD.uk | Sky Kids HD | 298 programmi
+NO  Sky.Mix.HD.uk | Sky Mix HD | 52 programmi
+NO  Sky.Nature.HD.uk | Sky Nature HD | 45 programmi
+SI  Sky.News.HD.uk | Sky News HD | 68 programmi
+NO  Sky.One.HD.uk | Sky One HD | 34 programmi
 NO  Sky.Premiere.uk | Sky Premiere | 22 programmi
 NO  Sky.ScFi/HorHD.uk | Sky ScFi/HorHD | 21 programmi
-NO  Sky.Sci-Fi.HD.uk | Sky Sci-Fi HD | 37 programmi
-NO  Sky.Sports.Football.HD.uk | Sky Sports Football HD | 83 programmi
-NO  Sky.Sports.NFL.uk | Sky Sports NFL | 46 programmi
+NO  Sky.Sci-Fi.HD.uk | Sky Sci-Fi HD | 38 programmi
+NO  Sky.Sports.Football.HD.uk | Sky Sports Football HD | 96 programmi
+NO  Sky.Sports.NFL.uk | Sky Sports NFL | 57 programmi
 NO  Sky.Sports.Ultra.HD.1.uk | Sky Sports Ultra HD 1 | 9 programmi
 NO  Sky.Sports.Ultra.HD.2.uk | Sky Sports Ultra HD 2 | 8 programmi
-NO  Sky.Thriller.HD.uk | Sky Thriller HD | 19 programmi
-NO  Sky.Valentine.uk | Sky Valentine | 21 programmi
-NO  Sky.Witness.HD.uk | Sky Witness HD | 53 programmi
+NO  Sky.Thriller.HD.uk | Sky Thriller HD | 20 programmi
+NO  Sky.Valentine.uk | Sky Valentine | 22 programmi
+NO  Sky.Witness.HD.uk | Sky Witness HD | 54 programmi
 NO  SkyAdventureHD.uk | SkyAdventureHD | 23 programmi
-NO  SkyHistory2HD.uk | SkyHistory2HD | 43 programmi
+NO  SkyHistory2HD.uk | SkyHistory2HD | 45 programmi
 NO  SkyMegaHitsHD.uk | SkyMegaHitsHD | 26 programmi
-NO  SkyNewsArabia.uk | SkyNewsArabia | 58 programmi
+NO  SkyNewsArabia.uk | SkyNewsArabia | 54 programmi
 NO  SkyPremiereHD.uk | SkyPremiereHD | 22 programmi
-NO  SkySp+.uk | SkySp+ | 34 programmi
-NO  SkySp+HD.uk | SkySp+HD | 34 programmi
-NO  SkySp.Action.uk | SkySp Action | 46 programmi
-NO  SkySp.ActionHD.uk | SkySp ActionHD | 46 programmi
-NO  SkySp.Cricket.uk | SkySp Cricket | 38 programmi
-NO  SkySp.F1.HD.uk | SkySp F1 HD | 34 programmi
-NO  SkySp.F1.uk | SkySp F1 | 34 programmi
-NO  SkySp.Fball.HD.uk | SkySp Fball HD | 83 programmi
-NO  SkySp.Fball.uk | SkySp Fball | 83 programmi
-NO  SkySp.Golf.HD.uk | SkySp Golf HD | 30 programmi
-NO  SkySp.Golf.uk | SkySp Golf | 30 programmi
+NO  SkySp+.uk | SkySp+ | 35 programmi
+NO  SkySp+HD.uk | SkySp+HD | 35 programmi
+NO  SkySp.Action.uk | SkySp Action | 57 programmi
+NO  SkySp.ActionHD.uk | SkySp ActionHD | 57 programmi
+NO  SkySp.Cricket.uk | SkySp Cricket | 33 programmi
+NO  SkySp.F1.HD.uk | SkySp F1 HD | 37 programmi
+NO  SkySp.F1.uk | SkySp F1 | 37 programmi
+NO  SkySp.Fball.HD.uk | SkySp Fball HD | 96 programmi
+NO  SkySp.Fball.uk | SkySp Fball | 96 programmi
+NO  SkySp.Golf.HD.uk | SkySp Golf HD | 24 programmi
+NO  SkySp.Golf.uk | SkySp Golf | 24 programmi
 NO  SkySp.Mix.HD.uk | SkySp Mix HD | 53 programmi
-NO  SkySp.News.HD.uk | SkySp News HD | 47 programmi
-NO  SkySp.PL.HD.uk | SkySp PL HD | 66 programmi
-NO  SkySp.Racing.HD.uk | SkySp Racing HD | 26 programmi
-NO  SkySp.Tennis.HD.uk | SkySp Tennis HD | 35 programmi
-NO  SkySpCricket.HD.uk | SkySpCricket HD | 38 programmi
+NO  SkySp.News.HD.uk | SkySp News HD | 49 programmi
+NO  SkySp.PL.HD.uk | SkySp PL HD | 64 programmi
+NO  SkySp.Racing.HD.uk | SkySp Racing HD | 21 programmi
+NO  SkySp.Tennis.HD.uk | SkySp Tennis HD | 36 programmi
+NO  SkySpCricket.HD.uk | SkySpCricket HD | 33 programmi
 NO  SkySpMainEvHD.uk | SkySpMainEvHD | 22 programmi
-NO  SkyValentineHD.uk | SkyValentineHD | 21 programmi
-NO  Smooth.uk | Smooth | 14 programmi
+NO  SkyValentineHD.uk | SkyValentineHD | 22 programmi
+NO  Smooth.uk | Smooth | 13 programmi
 NO  SonLife.uk | SonLife | 35 programmi
 NO  Spider-Man.HD.uk | Spider-Man HD | 26 programmi
-SI  TBN.UK.uk | TBN UK | 68 programmi
+SI  TBN.UK.uk | TBN UK | 71 programmi
 SI  TJC.HD.uk | TJC HD | 39 programmi
-NO  TLC+1.uk | TLC+1 | 60 programmi
-NO  TLC.HD.uk | TLC HD | 60 programmi
-NO  TNT.Sport.BoxOffice.HD.uk | TNT Sport BoxOffice HD | 7 programmi
-NO  TNT.Sports.1.HD.uk | TNT Sports 1 HD | 23 programmi
-NO  TNT.Sports.10.HD.uk | TNT Sports 10 HD | 4 programmi
-NO  TNT.Sports.2.HD.uk | TNT Sports 2 HD | 49 programmi
-NO  TNT.Sports.3.HD.uk | TNT Sports 3 HD | 46 programmi
-NO  TNT.Sports.4.HD.uk | TNT Sports 4 HD | 42 programmi
-NO  TNT.Sports.5.HD.uk | TNT Sports 5 HD | 4 programmi
-NO  TNT.Sports.6.HD.uk | TNT Sports 6 HD | 4 programmi
-NO  TNT.Sports.7.HD.uk | TNT Sports 7 HD | 4 programmi
-NO  TNT.Sports.8.HD.uk | TNT Sports 8 HD | 4 programmi
-NO  TNT.Sports.9.HD.uk | TNT Sports 9 HD | 4 programmi
-NO  TNT.Sports.Box.Office.2.uk | TNT Sports Box Office 2 | 7 programmi
-NO  TNT.Sports.Box.Office.uk | TNT Sports Box Office | 7 programmi
-NO  TNT.Sports.Ultimate.HD.uk | TNT Sports Ultimate HD | 9 programmi
-NO  TNTSBoxOff2HD.uk | TNTSBoxOff2HD | 7 programmi
-SI  TRT.World.HD.uk | TRT World HD | 76 programmi
-SI  TRT.World.uk | TRT World | 74 programmi
-NO  TV.One.uk | TV One | 66 programmi
+NO  TLC+1.uk | TLC+1 | 66 programmi
+SI  TLC.HD.uk | TLC HD | 68 programmi
+NO  TNT.Sport.BoxOffice.HD.uk | TNT Sport BoxOffice HD | 8 programmi
+NO  TNT.Sports.1.HD.uk | TNT Sports 1 HD | 27 programmi
+NO  TNT.Sports.10.HD.uk | TNT Sports 10 HD | 5 programmi
+NO  TNT.Sports.2.HD.uk | TNT Sports 2 HD | 51 programmi
+NO  TNT.Sports.3.HD.uk | TNT Sports 3 HD | 40 programmi
+NO  TNT.Sports.4.HD.uk | TNT Sports 4 HD | 45 programmi
+NO  TNT.Sports.5.HD.uk | TNT Sports 5 HD | 5 programmi
+NO  TNT.Sports.6.HD.uk | TNT Sports 6 HD | 5 programmi
+NO  TNT.Sports.7.HD.uk | TNT Sports 7 HD | 5 programmi
+NO  TNT.Sports.8.HD.uk | TNT Sports 8 HD | 5 programmi
+NO  TNT.Sports.9.HD.uk | TNT Sports 9 HD | 5 programmi
+NO  TNT.Sports.Box.Office.2.uk | TNT Sports Box Office 2 | 8 programmi
+NO  TNT.Sports.Box.Office.uk | TNT Sports Box Office | 8 programmi
+NO  TNT.Sports.Ultimate.HD.uk | TNT Sports Ultimate HD | 10 programmi
+NO  TNTSBoxOff2HD.uk | TNTSBoxOff2HD | 8 programmi
+SI  TRT.World.HD.uk | TRT World HD | 73 programmi
+SI  TRT.World.uk | TRT World | 71 programmi
+NO  TV.One.uk | TV One | 75 programmi
 NO  TV.Warehouse.uk | TV Warehouse | 77 programmi
 NO  TVC.News.uk | TVC News | 77 programmi
 SI  Takbeer.TV.uk | Takbeer TV | 39 programmi
-NO  TalkRadio.(TalkTV).uk | TalkRadio (TalkTV) | 15 programmi
-NO  TalkingPictures.uk | TalkingPictures | 32 programmi
-NO  Together.uk | Together | 42 programmi
+NO  TalkRadio.(TalkTV).uk | TalkRadio (TalkTV) | 14 programmi
+NO  TalkingPictures.uk | TalkingPictures | 31 programmi
+NO  Together.uk | Together | 44 programmi
 NO  Travelxp.uk | Travelxp | 77 programmi
-NO  True.Crime.+1.uk | True Crime +1 | 49 programmi
-NO  True.Crime.Xtra.uk | True Crime Xtra | 69 programmi
-SI  True.Crime.uk | True Crime | 51 programmi
-NO  U.and.Dave.HD.uk | U and Dave HD | 41 programmi
-NO  U.and.Dave.ja.vu.uk | U and Dave ja vu | 41 programmi
-NO  U.and.Drama+1.uk | U and Drama+1 | 37 programmi
-NO  U.and.Drama.+1.uk | U and Drama +1 | 37 programmi
-NO  U.and.Drama.uk | U and Drama | 36 programmi
+NO  True.Crime.+1.uk | True Crime +1 | 59 programmi
+NO  True.Crime.Xtra.uk | True Crime Xtra | 62 programmi
+SI  True.Crime.uk | True Crime | 60 programmi
+NO  U.and.Dave.HD.uk | U and Dave HD | 38 programmi
+NO  U.and.Dave.ja.vu.uk | U and Dave ja vu | 37 programmi
+NO  U.and.Drama+1.uk | U and Drama+1 | 39 programmi
+NO  U.and.Drama.+1.uk | U and Drama +1 | 39 programmi
+NO  U.and.Drama.uk | U and Drama | 39 programmi
 NO  U.and.Eden+1.uk | U and Eden+1 | 48 programmi
 NO  U.and.Eden.uk | U and Eden | 48 programmi
-NO  U.and.GOLD+1.uk | U and GOLD+1 | 33 programmi
-NO  U.and.GOLD.HD.uk | U and GOLD HD | 34 programmi
+NO  U.and.GOLD+1.uk | U and GOLD+1 | 39 programmi
+NO  U.and.GOLD.HD.uk | U and GOLD HD | 39 programmi
 NO  U.and.Gold.uk | Gold | 13 programmi
-NO  U.and.Laughs.uk | U and Laughs | 49 programmi
-NO  U.and.Real.Heroes.uk | U and Real Heroes | 45 programmi
-NO  U.and.The.Past.uk | U and The Past | 50 programmi
-NO  U.and.Transport.uk | U and Transport | 47 programmi
-NO  U.and.W+1.uk | U and W+1 | 39 programmi
-NO  U.and.W.HD.uk | U and W HD | 39 programmi
-NO  U.and.YESTERDAY+1.uk | U and YESTERDAY+1 | 41 programmi
-NO  U.and.YESTERDAY.uk | U and YESTERDAY | 41 programmi
-NO  U.and.alibi.HD.uk | U and alibi HD | 32 programmi
-NO  UTV.uk | UTV | 33 programmi
-SI  Utsav.Bharat.uk | Utsav Bharat | 53 programmi
+NO  U.and.Laughs.uk | U and Laughs | 50 programmi
+NO  U.and.Real.Heroes.uk | U and Real Heroes | 46 programmi
+NO  U.and.The.Past.uk | U and The Past | 51 programmi
+NO  U.and.Transport.uk | U and Transport | 48 programmi
+NO  U.and.W+1.uk | U and W+1 | 37 programmi
+NO  U.and.W.HD.uk | U and W HD | 38 programmi
+NO  U.and.YESTERDAY+1.uk | U and YESTERDAY+1 | 39 programmi
+NO  U.and.YESTERDAY.uk | U and YESTERDAY | 40 programmi
+NO  U.and.alibi.HD.uk | U and alibi HD | 30 programmi
+NO  UTV.uk | UTV | 34 programmi
+SI  Utsav.Bharat.uk | Utsav Bharat | 58 programmi
 NO  Utsav.GOLD.uk | Utsav GOLD | 14 programmi
 NO  Utsav.Gold.HD.uk | Utsav Gold HD | 14 programmi
-SI  Utsav.Plus.HD.uk | Utsav Plus HD | 74 programmi
-NO  Virgin.Media.Four.HD.uk | Virgin Media Four HD | 36 programmi
-NO  Virgin.Media.One.+1.uk | Virgin Media One +1 | 35 programmi
-NO  Virgin.Media.One.HD.uk | Virgin Media One HD | 35 programmi
-NO  Virgin.Media.Three.uk | Virgin Media Three | 31 programmi
-NO  Virgin.Media.Two.HD.uk | Virgin Media Two HD | 31 programmi
+SI  Utsav.Plus.HD.uk | Utsav Plus HD | 77 programmi
+NO  Virgin.Media.Four.HD.uk | Virgin Media Four HD | 38 programmi
+NO  Virgin.Media.One.+1.uk | Virgin Media One +1 | 39 programmi
+NO  Virgin.Media.One.HD.uk | Virgin Media One HD | 40 programmi
+NO  Virgin.Media.Three.uk | Virgin Media Three | 35 programmi
+NO  Virgin.Media.Two.HD.uk | Virgin Media Two HD | 36 programmi
 NO  Virgin.Radio.uk | Virgin Radio | 11 programmi
-NO  WRN.Europe.uk | WRN Europe | 55 programmi
-NO  Word.Network.uk | Word Network | 34 programmi
-NO  XXXpublicpikups.uk | XXXpublicpikups | 54 programmi
-NO  Zee.Cinema.uk | Zee Cinema | 15 programmi
-NO  Zee.TV.HD.uk | Zee TV HD | 55 programmi
-NO  alibi+1.uk | alibi+1 | 32 programmi
-NO  iON.TV.uk | iON TV | 52 programmi
-NO  revelation.uk | revelation | 51 programmi
+NO  WRN.Europe.uk | WRN Europe | 54 programmi
+NO  Word.Network.uk | Word Network | 37 programmi
+NO  XXXpublicpikups.uk | XXXpublicpikups | 55 programmi
+NO  Zee.Cinema.uk | Zee Cinema | 16 programmi
+NO  Zee.TV.HD.uk | Zee TV HD | 48 programmi
+NO  alibi+1.uk | alibi+1 | 31 programmi
+NO  iON.TV.uk | iON TV | 61 programmi
+NO  revelation.uk | revelation | 50 programmi
 SI  talkSPORT.uk | talkSPORT | 14 programmi
 
 == Canali delle PLAYLIST senza guida (per nome) ==
@@ -498,6 +498,7 @@ Homes Under Hammer (720p)
 Horse & Country TV (1080p)
 IBC Bakthi (1080p)
 IBC Tamil (1080p)
+Imam Hussein TV 3 (1080p)
 Inside Crime (1080p)
 Iran International (1080p)
 Judge Judy (Germany)
@@ -507,7 +508,6 @@ KTO (404p) [Not 24/7]
 Kanal Jadid
 Latest TV (480p)
 LoveWorld UK (1080p) [Not 24/7]
-LuaLua TV (1080p)
 MTA1 World (720p)
 MTA2 Europe (720p)
 MTA3 Al-Arabia (1080p)
@@ -594,6 +594,8 @@ Together TV Ⓢ
 Top Gear (1080p)
 Trace UK (1080p)
 Trailers UK (1080p)
+U&Dave (1080p)
+U&Eden (1080p)
 Undercover Boss Global (720p)
 Unsolved Mysteries UK
 Vantage Music UK (1080p) [Geo-blocked]
